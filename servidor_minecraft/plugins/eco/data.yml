@@ -1,0 +1,5 @@
+# For internal storage use only, do not modify.
+
+previous-handler: yaml
+legacy-data-migrated: true
+

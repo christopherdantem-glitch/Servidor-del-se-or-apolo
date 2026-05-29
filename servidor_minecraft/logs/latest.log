@@ -1,0 +1,1619 @@
+[17:19:05] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.11+10-1-24.04.2-Ubuntu; Ubuntu null) on Linux 6.8.0-1052-azure (amd64)
+[17:19:05] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.10-117-ver/1.21.10@df4b668 (2025-11-30T22:37:28Z) for Minecraft 1.21.10
+[17:19:05] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[17:19:23] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.pom
+[17:19:23] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-parent/1.7.36/slf4j-parent-1.7.36.pom
+[17:19:23] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[17:19:24] [ServerMain/INFO]: [PluginInitializerManager] Initialized 62 plugins
+[17:19:24] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (5):
+ - AdvancedKits (1.21.29), EconomyShopGUI (6.16.2), FancyNpcs (2.9.1), MiniMOTD (2.2.2), nightcore (2.11.0)
+[17:19:24] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (57):
+ - AdvancedEnchantments (9.22.7), AnimaBossBar (${project.version}), Annoncement (3.0), AxRewards (3.7.0), AxSellwands (1.12.0), BattlePass (5.0.3), CommandPanels (3.23.4), DeepVoid (2.22.0), DeluxeMenus (1.14.1-Release), EcoArmor (8.78.0), EcoItems (5.66.0), EcoJobs (3.72.0), EcoMobs (10.24.0), EcoPets (2.77.1), EcoSkills (3.67.1), EconomyX (2.8.3-FINAL), Essentials (2.22.0-dev+57-7775662), EssentialsChat (2.22.0-dev+57-7775662), EssentialsSpawn (2.22.0-dev+57-7775662), ExcellentCrates (6.6.1), ExecutableItems (7.26.2.3), GHolo (2.2.6), InfiniteGUI (1.1.10), ItemEdit (3.7.8), LuckPerms (5.5.0), MobsToEggs (1.7.22), ModelEngine (R4.0.9), Multiverse-Core (5.3.0), MythicMobs (5.11.0-SNAPSHOT-b95565d9), Ouranos (1.1.11), PinataParty (2.69.3), PlaceholderAPI (2.11.6), PlayerVaults (3.6.0-bSNAPSHOT), ProtectionStones (2.10.5), ProtocolLib (5.4.0), Rankup (3.15.2), RavenWelcome (1.0), RealMines (1.8.8), RealScoreboard (1.5.7), SCore (5.26.2.3), Shopkeepers (2.25.0), Simple_RTP (1.0.2-BETA), SkinsRestorer (15.10.0), Skulls (3.28.0), SpawnerMeta (25.5), TAB (5.4.0), Talismans (6.77.0), Vault (1.7.3-b131), VoidTeleport (2.4.5), VotifierPlus (1.4.3), WorldEdit (7.3.18+7298-4383852), WorldGuard (7.0.14+2339-43997ec), XVaults (2.1.2), eco (6.77.2), nLogin (2.0.11), zAuctionHouseV3 (3.2.4.0), zMenu (1.1.0.7)
+[17:19:30] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:19:33] [ServerMain/INFO]: Loaded 1461 recipes
+[17:19:33] [ServerMain/INFO]: Loaded 1574 advancements
+[17:19:33] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[17:19:33] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 359.9ms
+[17:19:34] [Server thread/INFO]: Starting minecraft server version 1.21.10
+[17:19:34] [Server thread/INFO]: Loading properties
+[17:19:34] [Server thread/INFO]: This server is running Paper version 1.21.10-117-ver/1.21.10@df4b668 (2025-11-30T22:37:28Z) (Implementing API version 1.21.10-R0.1-SNAPSHOT)
+[17:19:34] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[17:19:34] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[17:19:34] [Server thread/INFO]: Using 4 threads for Netty based IO
+[17:19:34] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[17:19:34] [Server thread/INFO]: Default game type: SURVIVAL
+[17:19:34] [Server thread/INFO]: Generating keypair
+[17:19:34] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:19:35] [Server thread/INFO]: Using epoll channel type
+[17:19:35] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[17:19:35] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loading 4 libraries... please wait
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/examination-api/1.3.0/examination-api-1.3.0.pom
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/22.0.0/annotations-22.0.0.pom
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/examination-string/1.3.0/examination-string-1.3.0.pom
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/24.1.0/annotations-24.1.0.pom
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/24.0.1/annotations-24.0.1.pom
+[17:19:35] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.pom
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.pom
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-gson/4.16.0/adventure-text-serializer-gson-4.16.0.pom
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-json/4.16.0/adventure-text-serializer-json-4.16.0.pom
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/option/1.0.0/option-1.0.0.pom
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/24.1.0/annotations-24.1.0.jar
+[17:19:36] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-0/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.jar
+[17:19:36] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-4/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/option/1.0.0/option-1.0.0.jar
+[17:19:36] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-1/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[17:19:36] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-2/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-gson/4.16.0/adventure-text-serializer-gson-4.16.0.jar
+[17:19:36] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-3/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-json/4.16.0/adventure-text-serializer-json-4.16.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-api/4.16.0/adventure-api-4.16.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-key/4.16.0/adventure-key-4.16.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/jetbrains/annotations/24.1.0/annotations-24.1.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-bukkit/4.3.2/adventure-platform-bukkit-4.3.2.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-api/4.3.2/adventure-platform-api-4.3.2.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.2/adventure-text-serializer-bungeecord-4.3.2.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-facet/4.3.2/adventure-platform-facet-4.3.2.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-viaversion/4.3.2/adventure-platform-viaversion-4.3.2.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-minimessage/4.16.0/adventure-text-minimessage-4.16.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-gson/4.16.0/adventure-text-serializer-gson-4.16.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-json/4.16.0/adventure-text-serializer-json-4.16.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/option/1.0.0/option-1.0.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loading 3 libraries... please wait
+[17:19:36] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-json/4.14.0/adventure-text-serializer-json-4.14.0.pom
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.13.0/adventure-text-serializer-legacy-4.13.0.pom
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/24.0.1/annotations-24.0.1.jar
+[17:19:37] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-1-0/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-json/4.14.0/adventure-text-serializer-json-4.14.0.jar
+[17:19:37] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-1-1/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.13.0/adventure-text-serializer-legacy-4.13.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-api/4.14.0/adventure-api-4.14.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-key/4.14.0/adventure-key-4.14.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/jetbrains/annotations/24.0.1/annotations-24.0.1.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-gson/4.14.0/adventure-text-serializer-gson-4.14.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-json/4.14.0/adventure-text-serializer-json-4.14.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.0/adventure-text-serializer-bungeecord-4.3.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [ModelEngine] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-legacy/4.13.0/adventure-text-serializer-legacy-4.13.0.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loading 1 libraries... please wait
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-all/4.1.118.Final/netty-all-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-buffer/4.1.118.Final/netty-buffer-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec/4.1.118.Final/netty-codec-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-dns/4.1.118.Final/netty-codec-dns-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-haproxy/4.1.118.Final/netty-codec-haproxy-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-http/4.1.118.Final/netty-codec-http-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-http2/4.1.118.Final/netty-codec-http2-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-memcache/4.1.118.Final/netty-codec-memcache-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-mqtt/4.1.118.Final/netty-codec-mqtt-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-redis/4.1.118.Final/netty-codec-redis-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-smtp/4.1.118.Final/netty-codec-smtp-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-socks/4.1.118.Final/netty-codec-socks-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-stomp/4.1.118.Final/netty-codec-stomp-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-codec-xml/4.1.118.Final/netty-codec-xml-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-common/4.1.118.Final/netty-common-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-handler/4.1.118.Final/netty-handler-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-native-unix-common/4.1.118.Final/netty-transport-native-unix-common-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-handler-proxy/4.1.118.Final/netty-handler-proxy-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-handler-ssl-ocsp/4.1.118.Final/netty-handler-ssl-ocsp-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-resolver/4.1.118.Final/netty-resolver-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-resolver-dns/4.1.118.Final/netty-resolver-dns-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport/4.1.118.Final/netty-transport-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-rxtx/4.1.118.Final/netty-transport-rxtx-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-sctp/4.1.118.Final/netty-transport-sctp-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-udt/4.1.118.Final/netty-transport-udt-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-classes-epoll/4.1.118.Final/netty-transport-classes-epoll-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-classes-kqueue/4.1.118.Final/netty-transport-classes-kqueue-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-resolver-dns-classes-macos/4.1.118.Final/netty-resolver-dns-classes-macos-4.1.118.Final.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-native-epoll/4.1.118.Final/netty-transport-native-epoll-4.1.118.Final-linux-x86_64.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-native-epoll/4.1.118.Final/netty-transport-native-epoll-4.1.118.Final-linux-aarch_64.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-native-epoll/4.1.118.Final/netty-transport-native-epoll-4.1.118.Final-linux-riscv64.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-native-kqueue/4.1.118.Final/netty-transport-native-kqueue-4.1.118.Final-osx-x86_64.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-transport-native-kqueue/4.1.118.Final/netty-transport-native-kqueue-4.1.118.Final-osx-aarch_64.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-resolver-dns-native-macos/4.1.118.Final/netty-resolver-dns-native-macos-4.1.118.Final-osx-x86_64.jar
+[17:19:37] [Server thread/INFO]: [SpigotLibraryLoader] [SCore] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/io/netty/netty-resolver-dns-native-macos/4.1.118.Final/netty-resolver-dns-native-macos-4.1.118.Final-osx-aarch_64.jar
+[17:19:38] [Server thread/INFO]: [eco] Initializing eco
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] [zMenu] Loading 1 libraries... please wait
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/mariadb/jdbc/mariadb-java-client/3.5.6/mariadb-java-client-3.5.6.pom
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/junit/junit-bom/5.7.0/junit-bom-5.7.0.pom
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/bom/2.21.1/bom-2.21.1.pom
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/aws-sdk-java-pom/2.21.1/aws-sdk-java-pom-2.21.1.pom
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/mariadb/jdbc/mariadb-java-client/3.5.6/mariadb-java-client-3.5.6.jar
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] [zMenu] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/mariadb/jdbc/mariadb-java-client/3.5.6/mariadb-java-client-3.5.6.jar
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loading 5 libraries... please wait
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/26.0.2/annotations-26.0.2.pom
+[17:19:39] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-gson/4.20.0/adventure-text-serializer-gson-4.20.0.pom
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-json/4.20.0/adventure-text-serializer-json-4.20.0.pom
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/option/1.1.0/option-1.1.0.pom
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.20.0/adventure-text-serializer-legacy-4.20.0.pom
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/26.0.2/annotations-26.0.2.jar
+[17:19:40] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-2-0/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-gson/4.20.0/adventure-text-serializer-gson-4.20.0.jar
+[17:19:40] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-2-2/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.20.0/adventure-text-serializer-legacy-4.20.0.jar
+[17:19:40] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-2-1/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-json/4.20.0/adventure-text-serializer-json-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-api/4.20.0/adventure-api-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-key/4.20.0/adventure-key-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/jetbrains/annotations/26.0.2/annotations-26.0.2.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-bukkit/4.3.4/adventure-platform-bukkit-4.3.4.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-api/4.3.4/adventure-platform-api-4.3.4.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.4/adventure-text-serializer-bungeecord-4.3.4.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-facet/4.3.4/adventure-platform-facet-4.3.4.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-platform-viaversion/4.3.4/adventure-platform-viaversion-4.3.4.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-minimessage/4.20.0/adventure-text-minimessage-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-gson/4.20.0/adventure-text-serializer-gson-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-json/4.20.0/adventure-text-serializer-json-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/option/1.1.0/option-1.1.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-commons/4.20.0/adventure-text-serializer-commons-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/net/kyori/adventure-text-serializer-legacy/4.20.0/adventure-text-serializer-legacy-4.20.0.jar
+[17:19:40] [Server thread/INFO]: [EcoItems] Initializing EcoItems
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loading 4 libraries... please wait
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/apache/apache/23/apache-23.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/junit/junit-bom/5.7.1/junit-bom-5.7.1.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-parent/2.0.17/slf4j-parent-2.0.17.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-bom/2.0.17/slf4j-bom-2.0.17.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/postgresql/postgresql/42.7.5/postgresql-42.7.5.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/checkerframework/checker-qual/3.48.3/checker-qual-3.48.3.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar
+[17:19:44] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-3-0/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/postgresql/postgresql/42.7.5/postgresql-42.7.5.jar
+[17:19:44] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-3-1/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/checkerframework/checker-qual/3.48.3/checker-qual-3.48.3.jar
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/com/zaxxer/HikariCP/7.0.2/HikariCP-7.0.2.jar
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/com/j256/ormlite/ormlite-jdbc/6.1/ormlite-jdbc-6.1.jar
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/postgresql/postgresql/42.7.5/postgresql-42.7.5.jar
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [BattlePass] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/checkerframework/checker-qual/3.48.3/checker-qual-3.48.3.jar
+[17:19:44] [Server thread/INFO]: [EcoMobs] Initializing EcoMobs
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] [MobsToEggs] Loading 1 libraries... please wait
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom
+[17:19:44] [Server thread/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar
+[17:19:45] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-4-0/INFO]: [SpigotLibraryLoader] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar
+[17:19:45] [Server thread/INFO]: [SpigotLibraryLoader] [MobsToEggs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar
+[17:19:45] [Server thread/INFO]: [SpigotLibraryLoader] [MobsToEggs] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/jetbrains/annotations/13.0/annotations-13.0.jar
+[17:19:45] [Server thread/INFO]: [MobsToEggs] Loading language files...
+[17:19:45] [Server thread/INFO]: [MobsToEggs] Language files loaded!
+[17:19:47] [Server thread/INFO]: [EcoJobs] Initializing EcoJobs
+[17:19:47] [Server thread/INFO]: [EcoSkills] Initializing EcoSkills
+[17:19:47] [Server thread/INFO]: [SpigotLibraryLoader] [zAuctionHouseV3] Loading 1 libraries... please wait
+[17:19:47] [Server thread/INFO]: [SpigotLibraryLoader] [zAuctionHouseV3] Loaded library /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/libraries/org/mariadb/jdbc/mariadb-java-client/3.5.6/mariadb-java-client-3.5.6.jar
+[17:19:47] [Server thread/WARN]: [org.bukkit.craftbukkit.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[17:19:57] [Server thread/WARN]: Legacy plugin EconomyX v2.8.3-FINAL does not specify an api-version.
+[17:19:57] [Server thread/WARN]: Legacy plugin PlayerVaults v3.6.0-bSNAPSHOT does not specify an api-version.
+[17:19:57] [Server thread/WARN]: Legacy plugin Annoncement v3.0 does not specify an api-version.
+[17:19:57] [Server thread/WARN]: Legacy plugin EcoPets v2.77.1 does not specify an api-version.
+[17:19:57] [Server thread/INFO]: [EcoPets] Initializing EcoPets
+[17:19:57] [Server thread/WARN]: Legacy plugin Talismans v6.77.0 does not specify an api-version.
+[17:19:57] [Server thread/INFO]: [Talismans] Initializing Talismans
+[17:19:57] [Server thread/WARN]: Legacy plugin EcoArmor v8.78.0 does not specify an api-version.
+[17:19:57] [Server thread/INFO]: [EcoArmor] Initializing EcoArmor
+[17:19:57] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.0
+[17:20:00] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[17:20:00] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.3.18+7298-4383852
+[17:20:01] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@4fe75f75]
+[17:20:01] [Server thread/INFO]: [WorldEdit] Default configuration file written: config.yml
+[17:20:01] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[17:20:01] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.14+2339-43997ec
+[17:20:01] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.3.0
+[17:20:01] [Server thread/INFO]: [MythicMobs] Loading server plugin MythicMobs v5.11.0-SNAPSHOT-b95565d9
+[17:20:01] [Server thread/INFO]: [LumineUtils] (io.lumine.mythic.bukkit.utils.) is bound to plugin MythicMobs - io.lumine.mythic.bukkit.MythicBukkit
+[17:20:01] [Server thread/INFO]: [MythicMobs] §x§f§f§0§0§0§0M§x§f§f§6§6§0§0y§x§f§f§c§c§0§0t§x§c§b§f§f§0§0h§x§6§5§f§f§0§0i§x§0§0§f§f§0§0c§x§0§0§f§f§6§6 §x§0§0§f§f§c§bE§x§0§0§c§b§f§fn§x§0§0§6§5§f§fa§x§0§0§0§0§f§fb§x§6§6§0§0§f§fl§x§c§c§0§0§f§fe§x§f§f§0§0§c§cd§x§f§f§0§0§6§6!
+[17:20:01] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.0
+[17:20:01] [Server thread/WARN]: [ProtocolLib] Version (MC: 1.21.10) has not yet been tested! Proceed with caution.
+[17:20:02] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.0-dev+57-7775662
+[17:20:02] [Server thread/INFO]: [GHolo] Loading server plugin GHolo v2.2.6
+[17:20:02] [Server thread/INFO]: [ModelEngine] Loading server plugin ModelEngine vR4.0.9
+[17:20:02] [Server thread/INFO]: [SCore] Loading server plugin SCore v5.26.2.3
+[17:20:02] [Server thread/INFO]: [nightcore] Loading server plugin nightcore v2.11.0
+[17:20:02] [Server thread/INFO]: [SpawnerMeta] Loading server plugin SpawnerMeta v25.5
+[17:20:02] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.22.0-dev+57-7775662
+[17:20:02] [Server thread/INFO]: [eco] Loading server plugin eco v6.77.2
+[17:20:02] [Server thread/INFO]: [ProtectionStones] Loading server plugin ProtectionStones v2.10.5
+[17:20:02] [Server thread/INFO]: [ExecutableItems] Loading server plugin ExecutableItems v7.26.2.3
+[17:20:02] [Server thread/INFO]: [EconomyShopGUI] Loading server plugin EconomyShopGUI v6.16.2
+[17:20:02] [Server thread/INFO]: [AdvancedEnchantments] Loading server plugin AdvancedEnchantments v9.22.7
+[17:20:02] [Server thread/INFO]: [zMenu] Loading server plugin zMenu v1.1.0.7
+[17:20:02] [Server thread/INFO]: [ItemEdit] Loading server plugin ItemEdit v3.7.8
+[17:20:02] [Server thread/INFO]: [Skulls] Loading server plugin Skulls v3.28.0
+[17:20:02] [Server thread/INFO]: [Skulls] Downloading dependency: https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.44.1.0/sqlite-jdbc-3.44.1.0.jar
+[17:20:02] [Server thread/WARN]: [Skulls] Could not add URL to classpath using any method: file:/workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/Skulls/libs/sqlite-jdbc-3.44.1.0.jar
+[17:20:02] [Server thread/INFO]: [Skulls] Loaded dependency: org.xerial:sqlite-jdbc:3.44.1.0
+[17:20:02] [Server thread/INFO]: [Skulls] Downloading dependency: https://repo1.maven.org/maven2/redis/clients/jedis/5.1.0/jedis-5.1.0.jar
+[17:20:02] [Server thread/WARN]: [Skulls] Could not add URL to classpath using any method: file:/workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/Skulls/libs/jedis-5.1.0.jar
+[17:20:02] [Server thread/INFO]: [Skulls] Loaded dependency: redis.clients:jedis:5.1.0
+[17:20:02] [Server thread/INFO]: [VotifierPlus] Loading server plugin VotifierPlus v1.4.3
+[17:20:02] [Server thread/INFO]: [EcoItems] Loading server plugin EcoItems v5.66.0
+[17:20:02] [Server thread/INFO]: [libreforge] Initializing libreforge
+[17:20:02] [Server thread/INFO]: [libreforge] Loading server plugin libreforge v4.79.0
+[17:20:02] [Server thread/INFO]: [AxSellwands] Loading server plugin AxSellwands v1.12.0
+[17:20:02] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.10.0
+[17:20:02] [Server thread/INFO]: [VoidTeleport] Loading server plugin VoidTeleport v2.4.5
+[17:20:02] [Server thread/INFO]: [BattlePass] Loading server plugin BattlePass v5.0.3
+[17:20:02] [Server thread/INFO]: [EcoMobs] Loading server plugin EcoMobs v10.24.0
+[17:20:02] [Server thread/INFO]: [Simple_RTP] Loading server plugin Simple_RTP v1.0.2-BETA
+[17:20:02] [Server thread/INFO]: [InfiniteGUI] Loading server plugin InfiniteGUI v1.1.10
+[17:20:02] [Server thread/INFO]: [MiniMOTD] Loading server plugin MiniMOTD v2.2.2
+[17:20:02] [Server thread/INFO]: [MobsToEggs] Loading server plugin MobsToEggs v1.7.22
+[17:20:02] [Server thread/INFO]: [TAB] Loading server plugin TAB v5.4.0
+[17:20:02] [Server thread/INFO]: [RealScoreboard] Loading server plugin RealScoreboard v1.5.7
+[17:20:02] [Server thread/INFO]: [AxRewards] Loading server plugin AxRewards v3.7.0
+[17:20:02] [Server thread/INFO]: [Shopkeepers] Loading server plugin Shopkeepers v2.25.0
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Loaded all plugin classes (671 ms).
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Compatibility provider loaded: 1_21_R8_paper
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Loading config.
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Config: 'data-version' updated from 4325 to 4556.
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': CAMEL_HUSK
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': NAUTILUS
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': PARCHED
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': ZOMBIE_NAUTILUS
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: All existing entity type names can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Saving config.
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Loading language file: language-en-default.yml
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': CAMEL_HUSK
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': NAUTILUS
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': PARCHED
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': ZOMBIE_NAUTILUS
+[17:20:03] [Server thread/WARN]: [Shopkeepers] Config: All existing entity type names can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Registering WorldGuard flag 'allow-shop'.
+[17:20:03] [Server thread/INFO]: [Shopkeepers] Registering defaults.
+[17:20:03] [Server thread/INFO]: [EcoJobs] Loading server plugin EcoJobs v3.72.0
+[17:20:03] [Server thread/INFO]: [EssentialsSpawn] Loading server plugin EssentialsSpawn v2.22.0-dev+57-7775662
+[17:20:03] [Server thread/INFO]: [EcoSkills] Loading server plugin EcoSkills v3.67.1
+[17:20:03] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.9.1
+[17:20:03] [Server thread/INFO]: [zAuctionHouseV3] Loading server plugin zAuctionHouseV3 v3.2.4.0
+[17:20:03] [Server thread/INFO]: [Rankup] Loading server plugin Rankup v3.15.2
+[17:20:03] [Server thread/INFO]: [Ouranos] Loading server plugin Ouranos v1.1.11
+[17:20:03] [Server thread/INFO]: [AdvancedKits] Loading server plugin AdvancedKits v1.21.29
+[17:20:03] [Server thread/INFO]: [XVaults] Loading server plugin XVaults v2.1.2
+[17:20:03] [Server thread/INFO]: [nLogin] Loading server plugin nLogin v2.0.11
+[17:20:03] [Server thread/INFO]: [nLogin] Downloading required dependencies (using 4 cores)
+[17:20:05] [Server thread/INFO]: [nLogin] Relocating dependencies (using 4 cores)
+[17:20:07] [Server thread/INFO]: [nLogin] All dependencies were loaded successfully. Took 4.01s
+[17:20:08] [Server thread/INFO]: [EconomyX] Loading server plugin EconomyX v2.8.3-FINAL
+[17:20:08] [Server thread/INFO]: [PlayerVaults] Loading server plugin PlayerVaults v3.6.0-bSNAPSHOT
+[17:20:08] [Server thread/INFO]: [Annoncement] Loading server plugin Annoncement v3.0
+[17:20:08] [Server thread/INFO]: >>----------------------------------
+[17:20:08] [Server thread/INFO]: [Annoncement] Loading...
+[17:20:08] [Server thread/INFO]: >>----------------------------------
+[17:20:08] [Server thread/INFO]: [DeepVoid] Loading server plugin DeepVoid v2.22.0
+[17:20:08] [Server thread/INFO]: [CommandPanels] Loading server plugin CommandPanels v3.23.4
+[17:20:08] [Server thread/INFO]: [DeluxeMenus] Loading server plugin DeluxeMenus v1.14.1-Release
+[17:20:08] [Server thread/WARN]: [DeluxeMenus] Could not setup a NMS hook for your server version! The following Item options will not work: nbt_int, nbt_ints, nbt_string and nbt_strings.
+[17:20:08] [Server thread/INFO]: [RavenWelcome] Loading server plugin RavenWelcome v1.0
+[17:20:08] [Server thread/INFO]: [RealMines] Loading server plugin RealMines v1.8.8
+[17:20:08] [Server thread/INFO]: [AnimaBossBar] Loading server plugin AnimaBossBar v${project.version}
+[17:20:08] [Server thread/INFO]: [PinataParty] Loading server plugin PinataParty v2.69.3
+[17:20:08] [Server thread/INFO]: [EcoPets] Loading server plugin EcoPets v2.77.1
+[17:20:08] [Server thread/INFO]: [Talismans] Loading server plugin Talismans v6.77.0
+[17:20:08] [Server thread/INFO]: [EcoArmor] Loading server plugin EcoArmor v8.78.0
+[17:20:08] [Server thread/INFO]: [ExcellentCrates] Loading server plugin ExcellentCrates v6.6.1
+[17:20:08] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[17:20:08] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.0
+[17:20:08] [Server thread/INFO]:         __    
+[17:20:08] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.0
+[17:20:08] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[17:20:08] [Server thread/INFO]: 
+[17:20:08] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[17:20:09] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[17:20:09] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[17:20:10] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[17:20:10] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 2023ms)
+[17:20:10] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[17:20:10] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[17:20:10] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[17:20:10] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[17:20:10] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[17:20:10] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.18+7298-4383852
+[17:20:10] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[17:20:11] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[17:20:11] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_9.PaperweightAdapter as the Bukkit adapter
+[17:20:12] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.0
+[17:20:12] [Server thread/INFO]: [ModelEngine] Enabling ModelEngine vR4.0.9
+[17:20:12] [Server thread/WARN]: [ModelEngine] [S] Unable to read the model ID cache file. If the file is missing, ignore this warning.
+[17:20:13] [Server thread/WARN]: [ModelEngine] [S] Unable to activate MineSkin skin generation: Empty API Key
+[17:20:13] [Server thread/INFO]: [ModelEngine] [S] Loading default skin: Steve
+[17:20:13] [Server thread/INFO]: [ModelEngine] [S] Registered default skin: Steve
+[17:20:13] [Server thread/INFO]: [ModelEngine] [S] Loading default skin: Alex
+[17:20:13] [Server thread/INFO]: [ModelEngine] [S] Registered default skin: Alex
+[17:20:13] [Server thread/INFO]: [nightcore] Enabling nightcore v2.11.0
+[17:20:13] [Server thread/INFO]: [nightcore] Server version detected as 1.21.10. Using paper-bridge.
+[17:20:13] [Server thread/WARN]: [nightcore] Lang file for the 'en' locale does not exist. Will use the 'en' one.
+[17:20:13] [Server thread/INFO]: [nightcore] Downloading 'en' assets from github...
+[17:20:13] [Server thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:20:13] [Server thread/INFO]: [nightcore] Time zone set as Etc/UTC
+[17:20:13] [Server thread/INFO]: [nightcore] Loaded 2 color schemes.
+[17:20:13] [Server thread/INFO]: [nightcore] Using 'custom' color scheme.
+[17:20:13] [Server thread/INFO]: [nightcore] Registered permissions provider: LuckPerms
+[17:20:13] [Server thread/INFO]: [nightcore] Registered item provider: 'vanilla'.
+[17:20:13] [Server thread/INFO]: [nightcore] Registered item provider: 'excellentcrates'.
+[17:20:13] [Server thread/INFO]: [nightcore] Registered item provider: 'excellentcrates_crate'.
+[17:20:13] [Server thread/INFO]: [nightcore] Registered item provider: 'excellentcrates_key'.
+[17:20:13] [Server thread/INFO]: [nightcore] Registered item provider: 'executableitems'.
+[17:20:13] [Server thread/INFO]: [nightcore] Vault detected! Loading currency...
+[17:20:13] [Server thread/INFO]: [nightcore] Currency registered: 'vault'.
+[17:20:13] [Server thread/INFO]: [nightcore] Currency registered: 'xp_level'.
+[17:20:13] [Server thread/INFO]: [nightcore] Currency registered: 'gold'.
+[17:20:13] [Server thread/INFO]: [nightcore] Currency registered: 'emerald'.
+[17:20:13] [Server thread/INFO]: [nightcore] Currency registered: 'custom_diamond'.
+[17:20:13] [Server thread/INFO]: [nightcore] Plugin loaded in 661 ms!
+[17:20:13] [Server thread/INFO]: [eco] Enabling eco v6.77.2
+[17:20:13] [Server thread/INFO]: [eco] Loading eco
+[17:20:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: eco [6.77.2]
+[17:20:13] [Server thread/INFO]: [eco] Loaded integrations: EconomyShopGUI, ExecutableItems, MythicMobs, ModelEngine, Essentials, Vault, PlaceholderAPI, WorldGuard
+[17:20:14] [Server thread/INFO]: [eco] Scanning for conflicts...
+[17:20:14] [Server thread/WARN]: [eco] MobsToEggs will likely conflict with eco! Reason: Kotlin found in libraries (lib-loader)
+[17:20:14] [Server thread/WARN]: [eco] You can fix the conflicts by either removing the conflicting plugins, or by asking on the support discord to have them patched!
+[17:20:14] [Server thread/WARN]: [eco] Only remove potentially conflicting plugins if you see Loader Constraint Violation / LinkageError anywhere
+[17:20:14] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.10.0
+[17:20:15] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 1.21.10.
+[17:20:15] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[17:20:15] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.10.0]
+[17:20:15] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
+[17:20:15] [Server thread/INFO]: [Ouranos] Enabling Ouranos v1.1.11
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] ----------------------------------------------
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     +==================+
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     |   SkinsRestorer  |
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     |------------------|
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     |  Standalone Mode |
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     +==================+
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] ----------------------------------------------
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     Version: 15.10.0
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     Commit: fcb9320
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer]     A new version (15.12.0) is available! Downloading update...
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] ----------------------------------------------
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] Want to support SkinsRestorer? Consider donating: https://skinsrestorer.net/donate
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] [GitHubUpdate] Downloading update...
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] [GitHubUpdate] Downloaded update in 276ms
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] [GitHubUpdate] Update saved as SkinsRestorer.jar
+[17:20:15] [Folia Async Scheduler Thread #2/INFO]: [SkinsRestorer] [GitHubUpdate] The update will be loaded on the next server restart
+[17:20:28] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Starting...
+[17:20:28] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@7af93823
+[17:20:28] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Start completed.
+[17:20:28] [Server thread/INFO]: [nLogin] Enabling nLogin v2.0.11
+[17:20:29] [Folia Async Scheduler Thread #3/INFO]: [nLogin] Download finished (took 102ms, hash = f2f7bbd18381d3277a86a72c893216603cffc78cb0768c540d01265535dedc48)
+[17:20:29] [Server thread/INFO]: [nLogin] Successful plugin core start (took 0.53s)
+[17:20:29] [Server thread/INFO]: [nLogin]           __             _       
+[17:20:29] [Server thread/INFO]: [nLogin]   _ __   / /  ___   __ _(_)_ __  
+[17:20:29] [Server thread/INFO]: [nLogin]  | '_ \ / /  / _ \ / _` | | '_ \ 
+[17:20:29] [Server thread/INFO]: [nLogin]  | | | / /__| (_) | (_| | | | | |
+[17:20:29] [Server thread/INFO]: [nLogin]  |_| |_\____/\___/ \__, |_|_| |_|
+[17:20:29] [Server thread/INFO]: [nLogin]                   |___/            
+[17:20:29] [Server thread/INFO]: [nLogin]  By: www.nickuc.com - V 2.0.11
+[17:20:29] [Server thread/INFO]: [nLogin]  
+[17:20:30] [Server thread/INFO]: [nLogin] Generating RSA keypair... (this may take a while)
+[17:20:30] [Server thread/INFO]: [nLogin] The RSA key pair was successfully generated. Took 0.33s
+[17:20:33] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:20:33] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:20:33] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:20:33] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:20:33] [Server thread/INFO]: Preparing level "world"
+[17:20:35] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[17:20:35] [Server thread/INFO]: Preparing spawn area: 100%
+[17:20:35] [Server thread/INFO]: Prepared spawn area in 4 ms
+[17:20:35] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[17:20:35] [Server thread/INFO]: Preparing spawn area: 100%
+[17:20:35] [Server thread/INFO]: Prepared spawn area in 4 ms
+[17:20:35] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[17:20:35] [Server thread/INFO]: Prepared spawn area in 0 ms
+[17:20:35] [Server thread/INFO]: Done preparing level "world" (1.469s)
+[17:20:35] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[17:20:35] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[17:20:35] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.14+2339-43997ec
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: config.yml
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: config_world.yml
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: blacklist.txt
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: config_world.yml
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: blacklist.txt
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: config_world.yml
+[17:20:35] [Server thread/INFO]: [WorldGuard] Default configuration file written: blacklist.txt
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[17:20:35] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[17:20:35] [Server thread/INFO]: [WorldGuard] Loading region data...
+[17:20:36] [Server thread/INFO]: [WorldGuard] Unloading and saving region data that is currently loaded...
+[17:20:36] [Server thread/INFO]: [WorldGuard] Loading region data for loaded worlds...
+[17:20:36] [Server thread/INFO]: [WorldGuard] Loading region data...
+[17:20:36] [Server thread/INFO]: [WorldGuard] Regions saved after UUID migration! This won't happen again unless you change the relevant configuration option in WorldGuard's config.
+[17:20:36] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.3.0
+[17:20:37] [Server thread/WARN]: [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+[17:20:37] [Server thread/WARN]: [Multiverse-Core] Original Location: X: 0 Y: 66 Z: 0 P: 0 Y: 0 
+[17:20:38] [Server thread/INFO]: [Multiverse-Core] New Spawn for 'world_nether' is located at: world_nether:3.50,69.00,-2.50:0.00:0.00
+[17:20:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: multiverse-core [5.3.0]
+[17:20:39] [Server thread/INFO]: [Multiverse-Core] API service loaded!
+[17:20:39] [Server thread/INFO]: [Multiverse-Core] Version 5.3.0 (API v5.3) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
+[17:20:39] [Server thread/INFO]: [Multiverse-Core] Loving Multiverse-Core? Please consider supporting the project with a small donation: https://github.com/sponsors/Multiverse
+[17:20:39] [Server thread/INFO]: [MythicMobs] Enabling MythicMobs v5.11.0-SNAPSHOT-b95565d9
+[17:20:39] [Server thread/INFO]: [MythicMobs] Loading MythicMobs for Paper (MC: 1.21.10)...
+[17:20:39] [Server thread/INFO]: [MythicMobs] The server is running Paper; enabled Paper exclusive functionality
+[17:20:42] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: mythic [5.0.0]
+[17:20:42] [Server thread/INFO]: [MythicMobs] Mythic PlaceholderAPI Support has been enabled!
+[17:20:42] [Server thread/INFO]: [MythicMobs] Mythic Vault Support has been enabled!
+[17:20:42] [Server thread/INFO]: [MythicMobs] Mythic WorldGuard Support has been enabled!
+[17:20:44] [Server thread/INFO]: [MythicMobs] Loading Packs...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loading Items...
+[17:20:45] [Server thread/INFO]: [MythicMobs] File ExampleItems.yml not found! Creating a new one...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loading Item Groups...
+[17:20:45] [Server thread/INFO]: [MythicMobs] All items loaded after 44ms!
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loading Skills...
+[17:20:45] [Server thread/INFO]: [MythicMobs] File ExampleSkills.yml not found! Creating a new one...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loaded 0 skill commands
+[17:20:45] [Server thread/INFO]: [MythicMobs] File VanillaMobs.yml not found! Creating a new one...
+[17:20:45] [Server thread/INFO]: [MythicMobs] File ExampleMobs.yml not found! Creating a new one...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loading Drop Tables...
+[17:20:45] [Server thread/INFO]: [MythicMobs] File ExampleDropTables.yml not found! Creating a new one...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loading Random Spawns...
+[17:20:45] [Server thread/INFO]: [MythicMobs] File ExampleRandomSpawns.yml not found! Creating a new one...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Loading Spawn Blocks...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Spawners folder not found! Creating...
+[17:20:45] [Server thread/INFO]: [MythicMobs] Second passes loaded after 15ms!
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 8 mobs.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 vanilla mob overrides.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 mob stacks.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 skills.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 random spawns.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 mythic items.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 2 drop tables.
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 mob spawners.
+[17:20:45] [Server thread/INFO]: [MythicMobs] MythicMobs configuration file loaded successfully.
+[17:20:45] [Server thread/INFO]: [MythicMobs] Started up bStats Metrics
+[17:20:45] [Server thread/INFO]: [MythicMobs] ✓ MythicMobs Premium v5.11.0 ( build b95565d9 ) has been successfully loaded!
+[17:20:45] [Server thread/INFO]: [Ouranos] [STDOUT] MythicMobs plugin loaded, enabling mob provider
+[17:20:45] [Server thread/WARN]: Nag author(s): '[Civious]' of 'Ouranos v1.1.11' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
+[17:20:46] [Server thread/INFO]: [MythicMobs] Model Engine Compatibility Loaded.
+[17:20:46] [Server thread/INFO]: [ModelEngine] [S] Compatibility applied: MythicMobs
+[17:20:46] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.0-dev+57-7775662
+[17:20:47] [Server thread/WARN]: [Essentials] Beginning Adventure locale file conversion.
+[17:20:47] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[17:20:47] [Server thread/INFO]: [Essentials] Creating config from template: plugins/Essentials/config.yml
+[17:20:47] [Server thread/WARN]: [Essentials] Missing userdata folder, aborting
+[17:20:47] [Server thread/INFO]: [Essentials] Creating config from template: plugins/Essentials/kits.yml
+[17:20:47] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[17:20:47] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[17:20:47] [Server thread/INFO]: [Essentials] Starting Essentials ban format conversion
+[17:20:47] [Server thread/INFO]: [Essentials] Attempting to migrate ignore list to UUIDs
+[17:20:47] [Server thread/INFO]: [Essentials] Attempting to migrate legacy userdata keys to Configurate
+[17:20:47] [Server thread/INFO]: [Essentials] Done converting random teleport config.
+[17:20:47] [Server thread/INFO]: [Essentials] Creating config from template: plugins/Essentials/worth.yml
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[17:20:47] [Server thread/INFO]: [Essentials] Creating config from template: plugins/Essentials/tpr.yml
+[17:20:47] [Server thread/INFO]: [Essentials] Loaded 46309 items from items.json.
+[17:20:47] [Server thread/INFO]: [Essentials] Creating config from template: plugins/Essentials/custom_items.yml
+[17:20:47] [Server thread/INFO]: [Essentials] Using locale en
+[17:20:47] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[17:20:47] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[17:20:47] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[17:20:47] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[17:20:47] [Server thread/INFO]: [GHolo] Enabling GHolo v2.2.6
+[17:20:47] [Server thread/INFO]: [GHolo] The plugin was successfully enabled.
+[17:20:47] [Server thread/INFO]: [GHolo] Link with PlaceholderAPI successful!
+[17:20:47] [Server thread/INFO]: [SCore] Enabling SCore v5.26.2.3
+[17:20:47] [Server thread/INFO]: SCore The library part of SCore is initializing ... (by SCore)
+[17:20:47] [Server thread/INFO]: SCore ExecutableItems hooked !  (7.26.2.3) Load After
+[17:20:47] [Server thread/INFO]: SCore PlaceholderAPI hooked !  (2.11.6)  Load Before
+[17:20:47] [Server thread/INFO]: SCore WorldGuard hooked !  (7.0.14+2339-43997ec)  Load Before
+[17:20:47] [Server thread/INFO]: SCore Vault hooked !  (1.7.3-b131)  Load Before
+[17:20:47] [Server thread/INFO]: SCore Multiverse-Core hooked !  (5.3.0)  Load Before
+[17:20:47] [Server thread/INFO]: SCore ProtocolLib hooked !
+[17:20:47] [Server thread/INFO]: SCore Creating the file: config.yml from the plugin jar (url: jar:file:/workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/.paper-remapped/SCore-5.26.2.3.jar!/config.yml)
+[17:20:47] [Server thread/INFO]: SCore Locale setup: EN
+[17:20:48] [Server thread/INFO]: SCore MythicMobs hooked !  (5.11.0-SNAPSHOT-b95565d9)  Load Before
+[17:20:48] [Server thread/INFO]: SCore ProtectionStones hooked !  (2.10.5) Load After
+[17:20:48] [Server thread/INFO]: SCore TAB hooked !  (5.4.0) Load After
+[17:20:48] [Server thread/INFO]: SCore EcoSkills hooked !  (3.67.1) Load After
+[17:20:48] [Server thread/INFO]: SCore WorldEdit hooked !  (7.3.18+7298-4383852)  Load Before
+[17:20:48] [Server thread/INFO]: SCore Language of the editor setup on EN
+[17:20:48] [Server thread/INFO]: SCore Creating the file: language_en.yml from the plugin jar (url: jar:file:/workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/.paper-remapped/SCore-5.26.2.3.jar!/language_en.yml)
+[17:20:48] [Server thread/INFO]: SCore will connect to the database hosted: In Local
+[17:20:48] [Server thread/INFO]: SCore Connection to the db...
+[17:20:48] [Server thread/INFO]: SCore will connect to the database hosted: In Local
+[17:20:48] [Server thread/INFO]: SCore Creating table SecurityOP if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table Commands if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table Cooldowns if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table Commands Player if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table Commands Entity if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table Commands Block if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table UsePerDay if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table AbsorptionQuery if not exists...
+[17:20:48] [Server thread/INFO]: SCore Creating table ATemporaryAttributesQuery if not exists...
+[17:20:48] [Server thread/INFO]: SCore SCore loaded 0 delayed commands saved
+[17:20:48] [Server thread/INFO]: ================ SCore ================
+[17:20:48] [Server thread/INFO]: SCore is running on Folia
+[17:20:48] [Server thread/INFO]: SCore is running on Paper or fork
+[17:20:48] [Server thread/INFO]: SCore Version of the server 1.21.10-117-df4b668 (MC: 1.21.10) !
+[17:20:48] [Server thread/INFO]: SCore Language for in-game messages setup on EN
+[17:20:48] [Server thread/INFO]: SCore Update of actionbarMessage in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of actionbarEnd in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of setActionbarOn in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of setActionbarOff in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of haveActionbarOn in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of haveActionbarOff in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of errorMoneyMsg in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of newBalanceMsg in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of newBalancePositiveMsg in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of noPlayerHit in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of noEntityHit in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of damageCommandKill in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of variableValueSet in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of variableDefaultValueSet in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore Update of shapeExecuted in your for the plugin > SCore in language: EN
+[17:20:48] [Server thread/INFO]: SCore CANT LOAD YOUR PROJECTILES, FOLDER 'projectiles' not found !
+[17:20:48] [Server thread/INFO]: SCore It will generate 56 default projectiles from jar : /com/ssomar/score/configs/projectiles/
+[17:20:48] [Server thread/INFO]: SCore /Default/arrow1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/egg1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/enderpearl1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/fireball1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/lingering1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/shulkerbullet1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/snowball1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/trident1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/tridentCustom1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/type.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /Default/witherskull1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/BLACK_HOLE_PROJECTILE.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/DEFAULT_INVISIBLE_ARROW.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/DEFAULT_INVISIBLE_ARROW_NO_GRAVITY.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/DEFAULT_INVISIBLE_ARROW_NO_GRAVITY_SPEED.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FAIRYTAIL_GRAY_FULLBUSTER_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FAIRYTAIL_NATSU_DRAGNEEL_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_ARCHER_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_ARCHER_2.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_CASTER_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_CASTER_2.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_CASTER_3.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_GILGAMESH_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_GILGAMESH_2.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_GILGAMESH_3.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FATE_RIDER_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/FIRE_WAND_PROJECTILE.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/HUNTERXHUNTER_GON_FREECSS_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/HUNTERXHUNTER_KURAPIKA_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/JERRY-CHIME_GUN_PROJECTILE_FILE.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MADOKA_HOMURA_AKEMI_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MADOKA_MADOKA_KANAME_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MADOKA_MAMI_TOMOE_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MHA_DENKI_KAMINARI_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MHA_IZUKU_MIDORIYA_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MHA_MINA_ASHIDO_ACID_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MHA_MINA_ASHIDO_ACID_2.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/MHA_SHOTO_TODOROKI_2.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_001_1_FIRE_FIST.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_001_2_FIRE_GUN.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_001_3_FIREFLY.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_002_1_FREEZE_BEAM.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_002_2_FREEZE_BOMB.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_003_1_TELEPORT.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_003_2_LIGHTNING_STRIKE.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_004_1_BLACK_HOLE.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_005_1_FLIGHT.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_005_2_FLAME_WALL.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/ONEPIECE_005_3_FIREBALL.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/OPM_GENOS_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/OPM_SPEED_O_SONIC_1.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/PACK_2_06.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/PACK_2_12.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/proj_pumpkin.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/proj_rainbow_projectile.yml was created !
+[17:20:48] [Server thread/INFO]: SCore /projectiles_not_editable/proj_tornado_blade.yml was created !
+[17:20:48] [Server thread/INFO]: SCore DEFAULT PROJECTILES CREATED !
+[17:20:48] [Server thread/INFO]: SCore CANT LOAD YOUR HARDNESSES, FOLDER 'hardnesses' not found !
+[17:20:48] [Server thread/INFO]: SCore It will generate 1 default hardnesses from jar : /com/ssomar/score/configs/hardnesses/
+[17:20:48] [Server thread/INFO]: SCore /Default/example.yml was created !
+[17:20:48] [Server thread/INFO]: SCore DEFAULT HARDNESSES CREATED !
+[17:20:48] [Server thread/INFO]: SCore CANT LOAD YOUR VARIABLES, FOLDER 'variables' not found !
+[17:20:48] [Server thread/INFO]: SCore It will generate 1 default variables from jar : /com/ssomar/score/configs/variables/
+[17:20:48] [Server thread/INFO]: SCore /Default/example.yml was created !
+[17:20:48] [Server thread/INFO]: SCore DEFAULT VARIABLES CREATED !
+[17:20:48] [Server thread/INFO]: SCore SCore loaded 1 variables from local files !
+[17:20:48] [Server thread/INFO]: [SCore] CustomListsManager: Loaded entity list 'ANNOYING_MOBS' with 3 entries
+[17:20:48] [Server thread/INFO]: [SCore] CustomListsManager: Loaded entity list 'HOSTILE_MOBS' with 4 entries
+[17:20:48] [Server thread/INFO]: [SCore] CustomListsManager: Loaded block list 'STUPID_BLOCKS' with 3 entries
+[17:20:48] [Server thread/INFO]: [SCore] CustomListsManager: Loaded block list 'ORES' with 5 entries
+[17:20:48] [Server thread/INFO]: [SCore] CustomListsManager: Loaded 2 entity lists and 2 block lists
+[17:20:48] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: SCore [1.0.0]
+[17:20:48] [Server thread/INFO]: ================ SCore ================
+[17:20:48] [Server thread/INFO]: [SpawnerMeta] Enabling SpawnerMeta v25.5
+[17:20:48] [Server thread/INFO]: [SpawnerMeta v25.4] enabled!
+[17:20:48] [Server thread/INFO]: [SpawnerMeta] Vault has been found, economy enabled!
+[17:20:48] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.22.0-dev+57-7775662
+[17:20:48] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[17:20:48] [Server thread/INFO]: [ProtectionStones] Enabling ProtectionStones v2.10.5
+[17:20:48] [Server thread/INFO]: [WorldGuard] Registering session handler dev.espi.protectionstones.flags.GreetingFlagHandler
+[17:20:48] [Server thread/INFO]: [WorldGuard] Registering session handler dev.espi.protectionstones.flags.FarewellFlagHandler
+[17:20:48] [Server thread/INFO]: [ProtectionStones] PlaceholderAPI support enabled!
+[17:20:48] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: protectionstones [2.10.5]
+[17:20:48] [Server thread/INFO]: [ProtectionStones] LuckPerms support enabled!
+[17:20:48] [Server thread/INFO]: [ProtectionStones] Protection Stone Blocks:
+[17:20:48] [Server thread/INFO]: [ProtectionStones] - EMERALD_ORE (64)
+[17:20:49] [Server thread/INFO]: [ProtectionStones] Building region cache...
+[17:20:49] [Server thread/INFO]: [ProtectionStones] Building UUID cache... (if slow change async-load-uuid-cache in the config to true)
+[17:20:49] [Server thread/INFO]: [ProtectionStones] Checking if PS regions have been updated to UUIDs...
+[17:20:49] [Server thread/INFO]: [ProtectionStones] §fProtectionStones has successfully started!
+[17:20:49] [Server thread/INFO]: [ExecutableItems] Enabling ExecutableItems v7.26.2.3
+[17:20:49] [Server thread/INFO]: ========*======== ExecutableItems ========*========
+[17:20:49] [Server thread/INFO]: ExecutableItems Download of the default pack succeeded (from Github) !
+[17:20:49] [Server thread/INFO]: ExecutableItems The pack contains textures from the Fantasy 3D Weapons pack made by nongko
+[17:20:49] [Server thread/INFO]: ExecutableItems Fantasy 3D Weapons pack discord: https://discord.gg/9YuWUr8guC
+[17:20:49] [Server thread/INFO]: ExecutableItems Fantasy 3D Weapons link: https://modrinth.com/resourcepack/fantasy-3d-weapons-cit
+[17:20:50] [Server thread/INFO]: Injector com.ssomar.score.pack.custom.PackHttpInjector registered (TPack selfhosting)
+[17:20:50] [Server thread/INFO]: ExecutableItems CANT LOAD YOUR ITEMS, FOLDER 'items' not found !
+[17:20:50] [Server thread/INFO]: ExecutableItems It will generate 258 default items from jar : /com/ssomar/executableitems/configs/items/
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Armor_Effect_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Dolphin_Leggings_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Enchant_Toggle_Boots_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Hat_Transformation_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_MeraMeraNoMi_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_MeraMeraNoMi_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Nature_Boots_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Speedy_01_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Speedy_02_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Speedy_03_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Prem_Speedy_04_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/Premium_Wall_Jump_Boots_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/armorpiece1_v1_12.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/armorpiece2_v1_12.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/armorpiece3_v1_12.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Armors/armorpiece4_v1_12.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_Elytra_Trail_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicBoots-particlesOFF_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicBoots-particlesON_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicChestplate-particlesOFF_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicChestplate-particlesON_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicHelmet-particlesOFF_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicHelmet-particlesON_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicLeggings-particlesOFF_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_EpicLeggings-particlesON_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_Firework_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Cosmetics/Prem_Rainbow_Helmet_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Crates/Free_Custom_Crate_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Crates/Free_Lotery_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Free_crescent_greataxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Free_crimson_lance_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Free_dragon_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Free_emerald_greatcleaver_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Free_lycanbane_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Free_piercer_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Prem_azure_sabre_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Prem_azure_scythe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Prem_black_iron_clobberer_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/Config/Prem_skeletonaxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_amethyst_greatblade_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_azure_greataxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_azure_greatsword_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_azure_shortsword_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_berserkers_cleaver_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_black_iron_greataxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_black_iron_greatsword_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_bloodyvengeance_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_calamityblade_thin.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_calamityblade_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_claymore_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_cleaver_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_crimsoncleaver_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_crystal_frostblade_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_crystal_frostscythe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_demonic_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_demons_blood_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_demonslayers_greatsword_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_emerald_sacrificial_cleaver_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_ethereal_frostblade_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_flamberge_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_gloomsteel_greataxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_gloomsteel_katana_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_gloomsteel_knife_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_grand_claymore_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_heavenly_partisan_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_invisible_shield_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_battleaxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_broadsword_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_dagger_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_greataxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_halberd_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_sai_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_iron_sickle_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_mace_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_moonlight_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_nature_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_oculus_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_opaline_lance_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_phantomguard_greatsword_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_phantomguard_partisan_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_polearm_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_revenants_darkscepter_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_revenants_gravecleaver_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_revenants_gravescepter_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_runic_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_solstice_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_spider_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_uchigatana_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_valhakyra_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_vesper_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_vindicator_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_viridian_greataxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_void_oculus_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_waraxe_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_windreaper_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_winterthorn_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_woodbludgeon_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_wooden_tonfa_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fanstasy_Pack/No_Config/Free_FLAT_zenith_v1_21_4.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fun/Free_Spit_v1_12.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Fun/Prem_Sprint_Counter_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Free_Epic_Anvil_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Free_Fly_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Free_Money_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Animal_Cake_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Animal_Egg_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Attribute_Item_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Baby_Mob_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Back_To_Death_Point_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Black_Powder_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Bomber_Item_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Creeper_Summoner_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Dash_Stick_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Dye_Selector_v_1_13.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Epic_Boots_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Escape_Staff_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Gem_Goal_Holder_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Gem_Miner_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Grass_Seed_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Halloween_Pumpkin_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Jerry-Chime_Gun_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Laser_Deployer_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Magic_Gem_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Overflux_Power_Orb_v_1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_Sand_GenBucket_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_SmokeBomb_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Misc/Prem_World_Teleporter_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Potions/Free_Epic_Potion_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Potions/Free_Heal_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Potions/Prem_Piglin_Curing_Potion_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Free_Epic_Pearl_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Free_Epic_Snowball_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Free_Homing_Arrow_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Prem_Black_Hole_Wand_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Prem_Boomerang_v1_13.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Prem_Fire_Wand_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Prem_Rainbow_Projectile_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Prem_Trident_Splash_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Prem_Triple_Charge_Crossbow_v_1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Premium_Explosive_Balls_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Projectiles/Premium_Flower_of_Truth_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Pvp/Free_Drop_Ball_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Pvp/Free_Stun_Ball_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Pvp/Prem_Boom_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Pvp/Prem_Shield_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Pvp/Prem_Turbo_Dash_v1_8.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_COLORS_OF_BEAUTY_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_FLAG_OF_PRIDE_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_HEART_ROCKET_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_PRISMA_1_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_PRISMA_2_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_PRISMA_3_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_PRISMA_4_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_RAINBOW_AXE_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /RainbowItems/RAINBOW_RAINBOW_BOW_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Free_Bucket5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Free_Drain_Sponge.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Free_Wifi_Crafting_Table.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Free_Wifi_Enderchest.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_AutoSmelt_Pickaxe_v1_18.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Auto_Replanter_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Compass_Adventurer.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Grappling_Hook.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Grass_Cutter_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Greedy_Pickaxe_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Infinite_Water_Bucket.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Malefic_Fishing_Rod.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Morph_Tools_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Motor_Pickaxe.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Obsidian_Destroyer.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Pickaxe_Stats.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Pickaxe_With_Storage.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Pumpkin_Axe.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Quick_Pickup_Shovel_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Refill_Bucket0.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Refill_Bucket1.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Replanter_Improved_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_RowPlanter_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Sack_Of_Cobblestone.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Sugar_Cane_Hoe.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Super_Grass_Tiller_v1_14.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Veinminer_Loot_Insta-Pickup.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Tools/Prem_Water_Drainer.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Charge_Hold_Stick.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Damage_Hook.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Gatling_Gun.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_GoroGoroNoMi_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Hack.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Hero_Sword.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_HieHieNoMi.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Homing_Proj_For_Entities.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Killer_Sword.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Meteor_Crossbow.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Powerful_Dragon_Head.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Reloadable_Gun.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Slam_Axe.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Solo_Leveling_Sword.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Special_Magic_Wand.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Spinning_Blade.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_ToriToriNoMi_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Tornado_Blade.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Tricolor_Crossbow_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_Wither_Lord_Mask_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Prem_YamiYamiNoMi_v1_20_5.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems /Weapons/Premium_Reach_Sword.yml was created !
+[17:20:50] [Server thread/INFO]: ExecutableItems DEFAULT ITEMS CREATED !
+[17:20:52] [Server thread/INFO]: ExecutableItems ERROR, Couldn't load the Material + GROUPS value of blocks from config, value: GRASS (Item: Prem_Grass_Cutter_v1_14).(detailedBlocks) >> Check the wiki if you want the list of materials and groups
+[17:20:52] [Server thread/INFO]: ExecutableItems Amount of Executable Items configurations loaded: 205
+[17:20:52] [Server thread/INFO]: SCore Update of receiveItem in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of fullInventory in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of timeLeft in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requirePermission in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of giveMessage in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of use in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of noHit in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of noEntityHit in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of cancelCraft in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of pickupLimitMessage in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of disableWorld in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredEIFirstPart in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredEIQuantity in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredEISeparator in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredItemsFirstPart in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredItemsQuantity in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredItemsSeparator in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of requiredLevel in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of waitProjectile in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of invalidOwner in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of errorUPDItem in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of errorUPDActivator in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of customCommandDamageKillMessage in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of noOwner in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: SCore Update of refreshValid in your for the plugin > ExecutableItems in language: EN
+[17:20:52] [Server thread/INFO]: ExecutableItems Items with display conditions :  
+[17:20:52] [Server thread/INFO]: ========*======== ExecutableItems ========*========
+[17:20:52] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ExecutableItems [1.0.0]
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.16.2
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initializing paper meta...
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 section configs from /sections/
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Default shops layout compatible with 121 created at /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/EconomyShopGUI/shops
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 shop configs from /shops/
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Successfully hooked into Vault and using EssentialsX Economy as economy provider
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 1 economy provider(s) for all 14 shop sections.
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using minecraft version 1.21.10...
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Spawner provider set to AUTO in config
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Automatically searching for compatible spawner provider....
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: SpawnerMeta found, integrating...
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using SpawnerMeta as spawner provider.
+[17:20:52] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: esgui [1.1.0]
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Debug mode is enabled.
+[17:20:52] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Loading all items...
+[17:20:53] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initialized - Took 1017ms to complete
+[17:20:53] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: There is an update available for EconomyShopGUI, you are running v6.16.2 but found v7.0.3.
+[17:20:53] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: Download at: https://www.spigotmc.org/resources/economyshopgui.69927/
+[17:20:53] [Server thread/INFO]: [AdvancedEnchantments] Enabling AdvancedEnchantments v9.22.7
+[17:20:53] [Server thread/INFO]: [AdvancedEnchantments] Loading Minecraft Version MC1_21_R7
+[17:20:53] [Server thread/INFO]: [AdvancedEnchantments] Loaded 7 armor sets.
+[17:20:53] [Server thread/INFO]: [AdvancedEnchantments] Loaded 5 weapons.
+[17:20:53] [Server thread/INFO]: [AdvancedEnchantments] Successfully hooked into economy plugin (Vault)
+[17:20:53] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: advancedenchantments [1.0.0]
+[17:20:53] [Server thread/INFO]: [zMenu] Enabling zMenu v1.1.0.7
+[17:20:53] [Server thread/INFO]: [zMenu v1.1.0.7] === ENABLE START ===
+[17:20:53] [Server thread/INFO]: [zMenu v1.1.0.7] Plugin Version V1.1.0.7
+[17:20:53] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: zmenu [1.1.0.7]
+[17:20:53] [Server thread/INFO]: [zMenu] The database connection is valid ! (SQLITE)
+[17:20:54] [Server thread/INFO]: [zMenu] Use ComponentMeta
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Paper server detected, loading Dialogs support
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] zMenu Config
+[17:20:54] [Server thread/INFO]: [zMenu] Registered Eco material loader
+[17:20:54] [Server thread/INFO]: [zMenu] Registered ExecutableItems material loader
+[17:20:54] [Server thread/INFO]: [zMenu] Registered MythicMobs material loader and listener
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/patterns/pattern_example.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/examples/switch.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/examples/playtimes.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/examples/cookies.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/advanced_inventory.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/example_punish.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/pro_inventory.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/inventories/basic_inventory.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/website/inventories.yml loaded successfully !
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/dialogs/multi_action-dialog.yml loaded successfully!
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/dialogs/default-dialog.yml loaded successfully!
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/dialogs/server_link-dialog.yml loaded successfully!
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zMenu/dialogs/confirmation-dialog.yml loaded successfully!
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Command /basic_command successfully register.
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Command /advanced_command successfully register.
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Command /pro_command successfully register.
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Command /openbook successfully register.
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Command /punish successfully register.
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] 
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] You can support zMenu by upgrading your account here: https://minecraft-inventory-builder.com/account-upgrade
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] zMenu’s site includes an inventory editor (under development), a marketplace (already available) is a forum (under development)
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] 
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] Loading 6 commands
+[17:20:54] [Server thread/INFO]: [zMenu v1.1.0.7] === ENABLE DONE (407ms) ===
+[17:20:54] [Server thread/INFO]: [ItemEdit] Enabling ItemEdit v3.7.8
+[17:20:54] [Server thread/INFO]: [ItemEdit] Hooking into MiniMessageAPI see https://webui.advntr.dev/
+[17:21:05] [Server thread/INFO]: [ItemEdit] Selected Storage Type: YAML
+[17:21:05] [Server thread/INFO]: [ItemEdit] Hooking into Vault
+[17:21:05] [Server thread/INFO]: [ItemEdit] Hooking into PlaceHolderAPI
+[17:21:05] [Server thread/INFO]: [ItemEdit] placeholders:
+[17:21:05] [Server thread/INFO]: [ItemEdit]   %itemedit_amount_<{itemid}>_[{slot}]_[{player}]%
+[17:21:05] [Server thread/INFO]: [ItemEdit]     shows how many itemid player has on slot
+[17:21:05] [Server thread/INFO]: [ItemEdit]     <{itemid}> for item id on serveritem
+[17:21:05] [Server thread/INFO]: [ItemEdit]     [{slot}] for the slot where the item should be counted, by default inventory
+[17:21:05] [Server thread/INFO]: [ItemEdit]       Values: inventory (include offhand), equip (include offhand), inventoryandequip (include offhand), hand, offhand, head, chest, legs, feet
+[17:21:05] [Server thread/INFO]: [ItemEdit]     [{player}] for the player, by default self
+[17:21:05] [Server thread/INFO]: [ItemEdit]     example: %itemedit_amount_{my_item_id}_{hand}%
+[17:21:05] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: itemedit [1.0]
+[17:21:05] [Server thread/INFO]: [ItemEdit] Hooking into MythicMobs
+[17:21:05] [Server thread/INFO]: [ItemEdit] # Enabled (took 11594 ms)
+[17:21:05] [Server thread/INFO]: [Skulls] Enabling Skulls v3.28.0
+[17:21:05] [Server thread/INFO]:  
+[17:21:05] [Server thread/INFO]: =============================
+[17:21:05] [Server thread/INFO]: Skulls v3.28.0 by Tweetzy
+[17:21:05] [Server thread/INFO]: Developer: Kiran Hart
+[17:21:06] [Server thread/INFO]: [Skulls] Initializing SQLite connection pool for Skulls
+[17:21:06] [Server thread/INFO]: [ca.tweetzy.skulls.flight.third_party.com.zaxxer.HikariDataSource] HikariPool-1 - Starting...
+[17:21:06] [Server thread/INFO]: [ca.tweetzy.skulls.flight.third_party.com.zaxxer.HikariDataSource] HikariPool-1 - Start completed.
+[17:21:06] [Server thread/INFO]: [Skulls] SQLite connection pool initialized successfully
+[17:21:06] [Server thread/INFO]: Skulls » Setting up vault economy provider
+[17:21:06] [Server thread/INFO]: [FlightCore] Enabling metrics for Skulls
+[17:21:06] [Server thread/INFO]: =============================
+[17:21:06] [Server thread/INFO]:  
+[17:21:06] [Server thread/INFO]: [VotifierPlus] Enabling VotifierPlus v1.4.3
+[17:21:06] [Server thread/INFO]: [VotifierPlus] Configuring Votifier for the first time...
+[17:21:06] [Server thread/INFO]: [VotifierPlus] ------------------------------------------------------------------------------
+[17:21:06] [Server thread/INFO]: [VotifierPlus] Assigning Votifier to listen on an open port 44571. If you are hosting server on a
+[17:21:06] [Server thread/INFO]: [VotifierPlus] shared server please check with your hosting provider to verify that this port
+[17:21:06] [Server thread/INFO]: [VotifierPlus] is available for your use. Chances are that your hosting provider will assign
+[17:21:06] [Server thread/INFO]: [VotifierPlus] a different port, which you need to specify in config.yml
+[17:21:06] [Server thread/INFO]: [VotifierPlus] ------------------------------------------------------------------------------
+[17:21:06] [Server thread/INFO]: [VotifierPlus] Votifier enabled.
+[17:21:06] [Server thread/INFO]: [EcoItems] Enabling EcoItems v5.66.0
+[17:21:06] [Server thread/INFO]: [EcoItems] Loading EcoItems
+[17:21:06] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ecoitems [5.66.0]
+[17:21:06] [Server thread/INFO]: [AxSellwands] Enabling AxSellwands v1.12.0
+[17:21:06] [Server thread/INFO]: [AxSellwands] Hooked into Vault!
+[17:21:06] [Server thread/INFO]: [AxSellwands] Using builtin prices!
+[17:21:06] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: axsellwands [1.0.0]
+[17:21:06] [Server thread/INFO]: [AxSellwands] Hooked into WorldGuard!
+[17:21:07] [Server thread/INFO]: [AxSellwands] Loaded plugin!
+[17:21:07] [Server thread/INFO]: [VoidTeleport] Enabling VoidTeleport v2.4.5
+[17:21:07] [Server thread/INFO]: 
+
+                ===================================================
+                                    VoidTeleport
+                ===================================================
+
+                              Current version: 2.4.5
+                        You are running the latest version!
+
+                ===================================================
+
+[17:21:07] [Server thread/INFO]: [VoidTeleport] Developed by EndlessGames.
+[17:21:07] [Server thread/INFO]: [BattlePass] Enabling BattlePass v5.0.3
+[17:21:07] [Server thread/INFO]: Thank you for installing BattlePass!
+[17:21:07] [Server thread/INFO]: - Need help? Join our community: https://discord.gg/advancedplugins
+[17:21:07] [Server thread/INFO]: - Enhance your experience with our UI overhaul by installing: https://battlepass.advancedplugins.net/immersive-ui
+[17:21:07] [Server thread/INFO]: - Looking for the best Minecraft hosting? MintServers offers UNLIMITED RAM and top-notch performance: https://mintservers.com
+[17:21:07] [Server thread/INFO]: [BattlePass] Updated settings.yml to latest version
+[17:21:07] [Server thread/INFO]: [BattlePass] Updated lang.yml to latest version
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the week-2 quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the event-easter quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the week-1 quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the week-4 quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the week-3 quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the week-pool quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Finished loading the daily quests. All quests loaded successfully.
+[17:21:07] [Server thread/INFO]: [BattlePass] Successfully loaded the pass type with the id: premium
+[17:21:07] [Server thread/INFO]: [BattlePass] Successfully loaded the pass type with the id: free
+[17:21:07] [Server thread/INFO]: [BattlePass] Register PlaceholderAPI placeholders
+[17:21:07] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: battlepass [1.1]
+[17:21:07] [Server thread/INFO]: [EcoMobs] Enabling EcoMobs v10.24.0
+[17:21:07] [Server thread/INFO]: [EcoMobs] Loading EcoMobs
+[17:21:07] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ecomobs [10.24.0]
+[17:21:08] [Server thread/INFO]: [EcoMobs] Loaded integrations: ModelEngine
+[17:21:08] [Server thread/INFO]: [Simple_RTP] Enabling Simple_RTP v1.0.2-BETA
+[17:21:08] [Server thread/INFO]: [Simple_RTP] Plugin has been enabled!
+[17:21:08] [Server thread/INFO]: [Simple_RTP] Thank you for using RTP plugin! by Jaeden
+[17:21:08] [Server thread/INFO]: [InfiniteGUI] Enabling InfiniteGUI v1.1.10
+[17:21:08] [Server thread/INFO]: [InfiniteGUI]    
+   ####   ###  ##  ### ###    ####   ###  ##    ####   #### ##  ### ###            ## ##   ##  ###    ####   
+    ##      ## ##   ##  ##     ##      ## ##     ##    # ## ##   ##  ##           ##   ##  ##   ##     ##    
+    ##     # ## #   ##         ##     # ## #     ##      ##      ##               ##       ##   ##     ##    
+    ##     ## ##    ## ##      ##     ## ##      ##      ##      ## ##            ##  ###  ##   ##     ##    
+    ##     ##  ##   ##         ##     ##  ##     ##      ##      ##               ##   ##  ##   ##     ##    
+    ##     ##  ##   ##         ##     ##  ##     ##      ##      ##  ##           ##   ##  ##   ##     ##    
+   ####   ###  ##  ####       ####   ###  ##    ####    ####    ### ###            ## ##    ## ##     ####
+ 
+[17:21:08] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: 1.21.10! Trying to find NMS support
+[17:21:08] [Server thread/WARN]: [NBTAPI] [NBTAPI] This Server-Version(1.21.10-R0.1-SNAPSHOT) is not supported by this NBT-API Version(2.13.1) located in InfiniteGUI. The NBT-API will try to work as good as it can! Some functions may not work!
+[17:21:08] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'InfiniteGUI' to create a bStats instance!
+[17:21:08] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: infinitegui [1.1.1]
+[17:21:08] [Server thread/INFO]: [MiniMOTD] Enabling MiniMOTD v2.2.2
+[17:21:08] [Server thread/INFO]: [MobsToEggs] Enabling MobsToEggs v1.7.22
+[17:21:08] [Server thread/INFO]: [MobsToEggs] Loading files for MobsToEggs...
+[17:21:08] [Server thread/INFO]: [MobsToEggs] Loading language: en
+[17:21:08] [Server thread/INFO]: [MobsToEggs] Using Dependencies:
+[17:21:08] [Server thread/INFO]: [MobsToEggs] ✔️ [Vault, WorldGuard, MythicMobs]
+[17:21:08] [Server thread/INFO]: [MobsToEggs] ❌ [NBTAPI, StackMob, Towny]
+[17:21:08] [Server thread/INFO]: [TAB] Enabling TAB v5.4.0
+[17:21:09] [Server thread/INFO]: [TAB] Enabled in 234ms
+[17:21:09] [Server thread/INFO]: [RealScoreboard] Enabling RealScoreboard v1.5.7
+[17:21:09] [Server thread/INFO]: [RealScoreboard]    ____            _ ____                     _                         _
+[17:21:09] [Server thread/INFO]: [RealScoreboard]   |  _ \ ___  __ _| / ___|  ___ ___  _ __ ___| |__   ___   __ _ _ __ __| |
+[17:21:09] [Server thread/INFO]: [RealScoreboard]   | |_) / _ \/ _` | \___ \ / __/ _ \| '__/ _ \ '_ \ / _ \ / _` | '__/ _` |
+[17:21:09] [Server thread/INFO]: [RealScoreboard]   |  _ <  __/ (_| | |___) | (_| (_) | | |  __/ |_) | (_) | (_| | | | (_| |
+[17:21:09] [Server thread/INFO]: [RealScoreboard]   |_| \_\___|\__,_|_|____/ \___\___/|_|  \___|_.__/ \___/ \__,_|_|  \__,_|
+[17:21:09] [Server thread/INFO]: [RealScoreboard]   Made by: JoseGamer_PT 		                      Version: 1.5.7
+[17:21:09] [Server thread/INFO]: [RealScoreboard] 
+[17:21:09] [Server thread/INFO]: [RealScoreboard] Loaded 2 conditions.
+[17:21:09] [Server thread/INFO]: [RealScoreboard] Loaded 2 scoreboards.
+[17:21:09] [Server thread/INFO]: [RealScoreboard] Server version: 1.21.10-R0.1-SNAPSHOT
+[17:21:09] [Server thread/INFO]: [RealScoreboard] Finished loading in 0.276 seconds.
+[17:21:09] [Server thread/INFO]: [RealScoreboard] <------------------ RealScoreboard v1.5.7 ------------------>
+[17:21:09] [Server thread/INFO]: [AxRewards] Enabling AxRewards v3.7.0
+[17:21:09] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: axrewards [1.0.0]
+[17:21:09] [Server thread/INFO]: [AxRewards] Hooked into PlaceholderAPI!
+[17:21:10] [Server thread/ERROR]: Error occurred while enabling AxRewards v3.7.0 (Is it up to date?)
+java.lang.IllegalStateException: A command with path 'axrewards reset' already exists!
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.lamp.core.CommandParser.putOrError(CommandParser.java:563) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.lamp.core.CommandParser.lambda$parse$4(CommandParser.java:203) ~[AxRewards-3.7.0.jar:?]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[?:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.lamp.core.CommandParser.parse(CommandParser.java:168) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.lamp.core.CommandParser.parse(CommandParser.java:109) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.lamp.core.BaseCommandHandler.register(BaseCommandHandler.java:185) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.lamp.bukkit.core.BukkitHandler.register(BukkitHandler.java:149) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.commands.CommandManager.load(CommandManager.java:73) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.AxRewards.enable(AxRewards.java:118) ~[AxRewards-3.7.0.jar:?]
+	at AxRewards-3.7.0.jar/com.artillexstudios.axrewards.libs.axapi.AxPlugin.onEnable(AxPlugin.java:146) ~[AxRewards-3.7.0.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:279) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:639) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:596) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:637) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:368) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1257) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:384) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:21:10] [Server thread/INFO]: [AxRewards] Disabling AxRewards v3.7.0
+[17:21:10] [Server thread/INFO]: [Shopkeepers] Enabling Shopkeepers v2.25.0
+[17:21:10] [Server thread/INFO]: [EcoJobs] Enabling EcoJobs v3.72.0
+[17:21:10] [Server thread/INFO]: [EcoJobs] Loading EcoJobs
+[17:21:10] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ecojobs [3.72.0]
+[17:21:10] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.22.0-dev+57-7775662
+[17:21:10] [Server thread/INFO]: [EssentialsSpawn] Starting Metrics. Opt-out using the global bStats config.
+[17:21:10] [Server thread/INFO]: [EcoSkills] Enabling EcoSkills v3.67.1
+[17:21:10] [Server thread/INFO]: [EcoSkills] Loading EcoSkills
+[17:21:10] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ecoskills [3.67.1]
+[17:21:10] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.9.1
+[17:21:10] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key
+[17:21:10] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Plugin has been updated from version N/A to 2.9.1.
+[17:21:10] [ForkJoinPool.commonPool-worker-2/WARN]: [FancyNpcs] 
+-------------------------------------------------------
+You are not using the latest version of the FancyNpcs plugin.
+Please update to the newest version (2.10.0).
+https://modrinth.com/plugin/FancyNpcs
+-------------------------------------------------------
+
+[17:21:10] [FancyLogger/INFO]: [FancyNpcs] (ForkJoinPool.commonPool-worker-2) WARN: You are not using the latest version of the FancyNpcs plugin.
+[17:21:11] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.9.1) has been enabled.
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3] Enabling zAuctionHouseV3 v3.2.4.0
+[17:21:11] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: zauctionhouse [3.2.4.0]
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] === ENABLE START ===
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Plugin Version V3.2.4.0
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading of 4 price items
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Creating default: plugins/zAuctionHouseV3/blacklistplayers.json
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/zAuctionHouseV3/blacklistplayers.json successfully saved !
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loaded config.yml
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading of 3 tax items
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loaded 4 blacklist items
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loaded 0 whitelist items
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Create default categories files.
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading 3 inventories
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading 0 commands
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3] Using SQLITE for storage
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Load SQL...
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3] /workspaces/Servidor-del-se-or-apolo/servidor_minecraft/plugins/zAuctionHouseV3/logs/2026-05-29.log has been successfully created !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/patterns/back.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/patterns/decoration.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/patterns/auction.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/patterns/pagination.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/economy.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/buyconfirminventory.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/expire.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/items.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/buyconfirm.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/search.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/sell.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/show.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/sellshow.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/auction.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/categories.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/removeconfirm.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/category.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/buying.yml loaded successfully !
+[17:21:11] [Server thread/INFO]: [zMenu v1.1.0.7] plugins/zAuctionHouseV3/inventories/adminremove.yml loaded successfully !
+[17:21:11] [Server thread/WARN]: [CurrenciesAPI] The framework is not up to date, the latest version is 1.0.13
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Register VAULT economy with name vault
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] Register ProtocolLib implementation
+[17:21:11] [Server thread/INFO]: [zAuctionHouseV3 v3.2.4.0] === ENABLE DONE (755ms) ===
+[17:21:11] [Server thread/INFO]: [Rankup] Enabling Rankup v3.15.2
+[17:21:11] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: rankup [3.15.2]
+[17:21:11] [Server thread/INFO]: [AdvancedKits] Enabling AdvancedKits v1.21.29
+[17:21:11] [Server thread/INFO]: [AdvancedKits] Bootstrapping runtime (libraries & configuration)...
+[17:21:11] [Server thread/INFO]: [AdvancedKits] Loading library boosted-yaml
+[17:21:11] [Server thread/INFO]: [AdvancedKits] Loading library YamlAssist
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library gson
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library XSeries
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library fast-uuid
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library bstats-bukkit
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library bstats-base
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library adventure-api
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library adventure-key
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library examination-api
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library examination-string
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library adventure-text-serializer-legacy
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Loading library adventure-text-minimessage
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Bootstrap completed successfully in 738 ms!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] [NBTAPI] Found Minecraft: 1.21.10! Trying to find NMS support
+[17:21:12] [Server thread/INFO]: [AdvancedKits] [NBTAPI] NMS support 'MC1_21_R6' loaded!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] [NBTAPI] Using the plugin 'AdvancedKits' to create a bStats instance!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully connected to the YAML database!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully registered economy with ID EXP!
+[17:21:12] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: advancedkits [1.21.29]
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into PlaceholderAPI (EXPANSION)!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into PlaceholderAPI (PLACEHOLDER)!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully registered economy with ID VAULT!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into Vault (ECONOMY) [EssentialsX Economy]!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into ItemEdit (ITEM)!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully registered economy with ID ESSENTIALS!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into Essentials (ECONOMY)!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into Skulls (ITEM)!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Successfully hooked into MythicMobs (ITEM)!
+[17:21:12] [Server thread/INFO]: [AdvancedKits] Enabled asynchronous tab completion support with PaperSpigot!
+[17:21:13] [Server thread/INFO]: [AdvancedKits] Successfully enabled in 1,235 ms!
+[17:21:13] [Server thread/INFO]: [XVaults] Enabling XVaults v2.1.2
+[17:21:13] [/INFO]: [AdvancedKits] There is a new update available.
+[17:21:13] [/INFO]: [AdvancedKits] Current installed version: v1.21.29
+[17:21:13] [/INFO]: [AdvancedKits] Latest available version: v1.23.11
+[17:21:13] [/INFO]: [AdvancedKits] Download link: https://www.spigotmc.org/resources/90054/
+[17:21:13] [Server thread/INFO]: [EconomyX] Enabling EconomyX v2.8.3-FINAL*
+[17:21:13] [Server thread/INFO]: [EconomyX] Vault found, Economy has been registered.
+[17:21:13] [Server thread/INFO]: [PlayerVaults] Enabling PlayerVaults v3.6.0-bSNAPSHOT*
+[17:21:13] [Server thread/INFO]: [Annoncement] Enabling Annoncement v3.0*
+[17:21:13] [Server thread/INFO]: >>----------------------------------
+[17:21:13] [Server thread/INFO]: [Annoncement] Loaded
+[17:21:13] [Server thread/INFO]: >>----------------------------------
+[17:21:13] [Server thread/INFO]: >>----------------------------------
+[17:21:13] [Server thread/INFO]: [Annoncement] Config Loaded !
+[17:21:13] [Server thread/INFO]: >>----------------------------------
+[17:21:13] [Server thread/INFO]: [DeepVoid] Enabling DeepVoid v2.22.0
+[17:21:13] [Server thread/INFO]: [DeepVoid] Database tables initialized
+[17:21:13] [Server thread/INFO]: [DeepVoid] Loaded 0 managed worlds and 0 DeepVoid worlds from database
+[17:21:13] [Server thread/INFO]: [DeepVoid] Registered default world: world
+[17:21:13] [Server thread/INFO]: [DeepVoid] Registered default world: world_nether
+[17:21:13] [Server thread/INFO]: [DeepVoid] Registered default world: world_the_end
+[17:21:13] [Server thread/INFO]: [DeepVoid] Saved world data to database
+[17:21:13] [Server thread/INFO]: [DeepVoid] Saved world data to database
+[17:21:13] [Server thread/INFO]: [DeepVoid] DeepVoid successfully enabled.
+[17:21:13] [Server thread/INFO]: [CommandPanels] Enabling CommandPanels v3.23.4
+[17:21:13] [Server thread/INFO]: [CommandPanels] RockyHawk's CommandPanels v3.23.4 Plugin Loading...
+[17:21:13] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: 1.21.10! Trying to find NMS support
+[17:21:13] [Server thread/WARN]: [NBTAPI] [NBTAPI] This Server-Version(1.21.10-R0.1-SNAPSHOT) is not supported by this NBT-API Version(2.15.1-SNAPSHOT) located in CommandPanels. The NBT-API will try to work as good as it can! Some functions may not work!
+[17:21:13] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'CommandPanels' to create a bStats instance!
+[17:21:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: commandpanels [3.23.4]
+[17:21:13] [Server thread/INFO]: [CommandPanels] RockyHawk's CommandPanels v3.23.4 Plugin Loaded!
+[17:21:13] [Server thread/INFO]: [DeluxeMenus] Enabling DeluxeMenus v1.14.1-Release
+[17:21:13] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into PlaceholderAPI!
+[17:21:13] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into Vault!
+[17:21:13] [Server thread/WARN]: [DeluxeMenus] Found 'data' option for item: teststone in menu: basics_menu. This option is deprecated and will be removed soon. Please use 'damage' instead.
+[17:21:13] [Server thread/INFO]: [DeluxeMenus] 3 GUI menus loaded!
+[17:21:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: deluxemenus [1.14.1-Release]
+[17:21:13] [Server thread/INFO]: [RavenWelcome] Enabling RavenWelcome v1.0
+[17:21:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ravenwelcome [1.0]
+[17:21:13] [Server thread/INFO]: [RavenWelcome] PlaceholderAPI expansion registered!
+[17:21:13] [Server thread/INFO]: [RealMines] Enabling RealMines v1.8.8
+[17:21:13] [Server thread/INFO]: [RealMines]    _____           ____  ____
+[17:21:13] [Server thread/INFO]: [RealMines]   | ___ \         | |  \/  (_)  Version: 1.8.8
+[17:21:13] [Server thread/INFO]: [RealMines]   | |_/ /___  __ _| | .  . |_ _ __   ___  ___
+[17:21:13] [Server thread/INFO]: [RealMines]   |    // _ \/ _` | | |\/| | | '_ \ / _ \/ __|
+[17:21:13] [Server thread/INFO]: [RealMines]   | |\ \  __/ (_| | | |  | | | | | |  __/\__ \
+[17:21:13] [Server thread/INFO]: [RealMines]   \_| \_\___|\__,_|_\_|  |_/_|_| |_|\___||___/
+[17:21:13] [Server thread/INFO]: [RealMines]                          Made by: JoseGamer_PT
+[17:21:14] [Server thread/INFO]: [RealMines] Hooked into Vault!
+[17:21:14] [Server thread/INFO]: [RealMines] Loading Mines.
+[17:21:14] [Server thread/INFO]: [RealMines] Loaded 0 mines and 0 mine signs.
+[17:21:14] [Server thread/INFO]: [RealMines] Loaded 0 mine tasks.
+[17:21:14] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: realmines [1.8.8]
+[17:21:14] [Server thread/INFO]: [RealMines] Hooked onto PlaceholderAPI!
+[17:21:14] [Server thread/INFO]: [RealMines] Using FAWE/WorldEdit for block placement.
+[17:21:14] [Server thread/INFO]: [RealMines] Finished loading in 0.339 seconds.
+[17:21:14] [Server thread/INFO]: [RealMines] <------------------ RealMines v1.8.8 ------------------>
+[17:21:14] [Server thread/INFO]: [AnimaBossBar] Enabling AnimaBossBar v${project.version}
+[17:21:14] [Server thread/INFO]: [AnimaBossBar] AnimaBossBar enabled.
+[17:21:14] [Server thread/INFO]: [PinataParty] Enabling PinataParty v2.69.3
+[17:21:14] [Server thread/INFO]: [PinataParty] Loading data...
+[17:21:14] [Server thread/INFO]: [PinataParty] Registering hooks...
+[17:21:14] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: pinataparty [2.69.3]
+[17:21:14] [Server thread/INFO]: [PinataParty] Hooked into PlaceholderAPI
+[17:21:14] [Server thread/INFO]: [PinataParty] Hooked into VotifierPlus
+[17:21:14] [Server thread/INFO]: [PinataParty] Hooked into Vault
+[17:21:14] [Server thread/INFO]: [PinataParty] Registering commands...
+[17:21:14] [Server thread/INFO]: [PinataParty] Registering listeners...
+[17:21:14] [Server thread/INFO]: [PinataParty] Starting tasks...
+[17:21:14] [Server thread/INFO]: [PinataParty] Starting metrics...
+[17:21:14] [Server thread/INFO]: [PinataParty] Plugin registered to 429752 | 1390746895
+[17:21:14] [Server thread/INFO]: [PinataParty] Done and enabled in 37.64ms
+[17:21:14] [Server thread/INFO]: [EcoPets] Enabling EcoPets v2.77.1*
+[17:21:14] [Server thread/INFO]: [EcoPets] Loading EcoPets
+[17:21:14] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ecopets [2.77.1]
+[17:21:14] [Server thread/INFO]: [EcoPets] Loaded integrations: ModelEngine
+[17:21:14] [Server thread/INFO]: [Talismans] Enabling Talismans v6.77.0*
+[17:21:14] [Server thread/INFO]: [Talismans] Loading Talismans
+[17:21:14] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: talismans [6.77.0]
+[17:21:14] [Server thread/INFO]: [EcoArmor] Enabling EcoArmor v8.78.0*
+[17:21:14] [Server thread/INFO]: [EcoArmor] Loading EcoArmor
+[17:21:14] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ecoarmor [8.78.0]
+[17:21:14] [Server thread/INFO]: [ExcellentCrates] Enabling ExcellentCrates v6.6.1
+[17:21:14] [Server thread/INFO]: [ExcellentCrates] Powered by nightcore
+[17:21:15] [Server thread/WARN]: [ExcellentCrates] Lang file for the 'en' locale does not exist. Will use the 'en' one.
+[17:21:15] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] ExcellentCratesPool - Starting...
+[17:21:15] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] ExcellentCratesPool - Added connection org.sqlite.jdbc4.JDBC4Connection@784ea018
+[17:21:15] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] ExcellentCratesPool - Start completed.
+[17:21:15] [Server thread/INFO]: [ExcellentCrates] Loaded 8 crate openings.
+[17:21:15] [Server thread/INFO]: [ExcellentCrates] Loaded 0 crate keys.
+[17:21:15] [Server thread/INFO]: [ExcellentCrates] Loaded 3 rarities!
+[17:21:15] [Server thread/INFO]: [ExcellentCrates] Loaded 0 crates.
+[17:21:15] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: excellentcrates [6.6.1]
+[17:21:15] [Server thread/INFO]: [ExcellentCrates] Plugin loaded in 1407 ms!
+[17:21:15] [Server thread/INFO]: [libreforge] Enabling libreforge v4.79.0
+[17:21:15] [Server thread/INFO]: [libreforge] Loading libreforge
+[17:21:15] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: libreforge [4.79.0]
+[17:21:15] [Server thread/INFO]: [libreforge] Loaded integrations: TAB, FancyNpcs, MythicMobs, ModelEngine, Vault, WorldGuard
+[17:21:15] [Server thread/INFO]: [libreforge] 
+[17:21:15] [Server thread/INFO]: [libreforge] Hey, what's this plugin doing here? I didn't install it!
+[17:21:15] [Server thread/INFO]: [libreforge] libreforge is the effects system for plugins like EcoEnchants,
+[17:21:15] [Server thread/INFO]: [libreforge] EcoJobs, EcoItems, etc. If you're looking for config options for
+[17:21:15] [Server thread/INFO]: [libreforge] things like cooldown messages, lrcdb, and stuff like that, you'll
+[17:21:15] [Server thread/INFO]: [libreforge] find it under /plugins/libreforge
+[17:21:15] [Server thread/INFO]: [libreforge] 
+[17:21:15] [Server thread/INFO]: [libreforge] Don't worry about updating libreforge, it's handled automatically!
+[17:21:15] [Server thread/INFO]: [libreforge] 
+[17:21:16] [Server thread/INFO]: [spark] Starting background profiler...
+[17:21:17] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[17:21:17] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[17:21:17] [Server thread/INFO]: Running delayed init tasks
+[17:21:17] [ForkJoinPool.commonPool-worker-3/INFO]: [ModelEngine] [A] 
+[17:21:17] [ForkJoinPool.commonPool-worker-3/INFO]: [ModelEngine] [A] [Importing models]
+[17:21:17] [ForkJoinPool.commonPool-worker-3/WARN]: [ModelEngine] [A] Unable to read the model ID cache file. If the file is missing, ignore this warning.
+[17:21:17] [Craft Scheduler Thread - 5 - Essentials/INFO]: [Essentials] Fetching version information...
+[17:21:17] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[17:21:17] [Craft Scheduler Thread - 17 - PlayerVaults/INFO]: [PlayerVaults] We didn't find an update!
+[17:21:17] [Craft Scheduler Thread - 16 - zAuctionHouseV3/INFO]: [zAuctionHouseV3] The database connection is valid ! (192.168.10.10)
+[17:21:17] [Craft Scheduler Thread - 19 - RealMines/INFO]: [RealMines] The plugin is updated to the latest version.
+[17:21:17] [Craft Scheduler Thread - 19 - Vault/INFO]: [Vault] Checking for Updates ... 
+[17:21:17] [Craft Scheduler Thread - 19 - Vault/INFO]: [Vault] No new version available
+[17:21:17] [Craft Scheduler Thread - 18 - PinataParty/INFO]: [PinataParty] v2.69.4 is available! You are running v2.69.3!
+[17:21:17] [Craft Scheduler Thread - 18 - PinataParty/INFO]: [PinataParty] Download it here: https://www.spigotmc.org/resources/59318/
+[17:21:17] [Craft Scheduler Thread - 6 - RealScoreboard/INFO]: [RealScoreboard] The plugin is updated to the latest version.
+[17:21:17] [pool-32-thread-1/INFO]: [ModelEngine] [A] 
+[17:21:17] [pool-32-thread-1/INFO]: [ModelEngine] [A] Importing internal_fire.bbmodel.
+[17:21:17] [Server thread/WARN]: [AdvancedEnchantments] Task #66 for AdvancedEnchantments v9.22.7 generated an exception
+java.io.IOException: Server returned HTTP response code: 429 for URL: http://servers.advancedmarket.co/ae/apitest.php?&userId=25090&minecraftVersion=121&aeVersion=9.22.7&re=false&playerCount=0
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:2028) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1629) ~[?:?]
+	at AdvancedEnchantments-9.22.7.jar/net.advancedplugins.ae.Core$2.run(Core.java:388) ~[AdvancedEnchantments-9.22.7.jar:?]
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at org.bukkit.craftbukkit.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:474) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1271) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:384) ~[paper-1.21.10.jar:1.21.10-117-df4b668]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:21:17] [Server thread/INFO]: Skulls » Could not find any skulls, attempting to redownload them!
+[17:21:17] [pool-87-thread-1/INFO]: [BattlePass] [STDOUT] Leaderboards reloaded in 3 ms
+[17:21:17] [pool-87-thread-1/WARN]: Nag author(s): '[]' of 'BattlePass v5.0.3' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
+[17:21:17] [Craft Scheduler Thread - 16 - zAuctionHouseV3/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading items
+[17:21:17] [Craft Scheduler Thread - 16 - zAuctionHouseV3/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading transactions
+[17:21:17] [pool-104-thread-2/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading of transactions successfully completed.
+[17:21:17] [pool-32-thread-4/INFO]: [ModelEngine] [A] 
+[17:21:17] [pool-104-thread-1/INFO]: [zAuctionHouseV3 v3.2.4.0] Loading of items successfully completed.
+[17:21:17] [pool-32-thread-4/INFO]: [ModelEngine] [A] Resource pack zipped.
+[17:21:17] [pool-32-thread-4/INFO]: [ModelEngine] [A] Generator Profiled:
+[17:21:17] [pool-32-thread-4/INFO]: [ModelEngine] [A]  - Import Phase: 136.2ms
+[17:21:17] [pool-32-thread-4/INFO]: [ModelEngine] [A]  - Assets Phase: 26.8ms
+[17:21:17] [pool-32-thread-4/INFO]: [ModelEngine] [A]  - Zipping Phase: 84.0ms
+[17:21:17] [Craft Scheduler Thread - 11 - EcoItems/WARN]: [EcoItems] EcoItems is out of date! (Version 5.66.0)
+[17:21:17] [Craft Scheduler Thread - 11 - EcoItems/WARN]: [EcoItems] The newest version is 5.68.0
+[17:21:17] [Craft Scheduler Thread - 11 - EcoItems/WARN]: [EcoItems] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 5 - Essentials/WARN]: [Essentials] You're 55 EssentialsX dev build(s) out of date!
+[17:21:17] [Craft Scheduler Thread - 5 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html
+[17:21:17] [Craft Scheduler Thread - 20 - Talismans/WARN]: [Talismans] Talismans is out of date! (Version 6.77.0)
+[17:21:17] [Craft Scheduler Thread - 20 - Talismans/WARN]: [Talismans] The newest version is 6.79.0
+[17:21:17] [Craft Scheduler Thread - 20 - Talismans/WARN]: [Talismans] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 17 - EcoPets/WARN]: [EcoPets] EcoPets is out of date! (Version 2.77.1)
+[17:21:17] [Craft Scheduler Thread - 17 - EcoPets/WARN]: [EcoPets] The newest version is 2.79.0
+[17:21:17] [Craft Scheduler Thread - 17 - EcoPets/WARN]: [EcoPets] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 15 - EcoJobs/WARN]: [EcoJobs] EcoJobs is out of date! (Version 3.72.0)
+[17:21:17] [Craft Scheduler Thread - 15 - EcoJobs/WARN]: [EcoJobs] The newest version is 3.79.0
+[17:21:17] [Craft Scheduler Thread - 15 - EcoJobs/WARN]: [EcoJobs] Download the new version!
+[17:21:17] [ForkJoinPool.commonPool-worker-2/INFO]: [MiniMOTD] There is an update available for MiniMOTD!
+[17:21:17] [ForkJoinPool.commonPool-worker-2/INFO]: [MiniMOTD] This server is running version v2.2.2, which is 1 versions outdated.
+[17:21:17] [ForkJoinPool.commonPool-worker-2/INFO]: [MiniMOTD] Download the latest version, v2.2.3 from Modrinth at the link below:
+[17:21:17] [ForkJoinPool.commonPool-worker-2/INFO]: [MiniMOTD] https://modrinth.com/plugin/minimotd
+[17:21:17] [Craft Scheduler Thread - 8 - eco/WARN]: [eco] eco is out of date! (Version 6.77.2)
+[17:21:17] [Craft Scheduler Thread - 8 - eco/WARN]: [eco] The newest version is 6.77.5
+[17:21:17] [Craft Scheduler Thread - 8 - eco/WARN]: [eco] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 14 - EcoMobs/WARN]: [EcoMobs] EcoMobs is out of date! (Version 10.24.0)
+[17:21:17] [Craft Scheduler Thread - 14 - EcoMobs/WARN]: [EcoMobs] The newest version is 10.26.0
+[17:21:17] [Craft Scheduler Thread - 14 - EcoMobs/WARN]: [EcoMobs] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 13 - EcoSkills/WARN]: [EcoSkills] EcoSkills is out of date! (Version 3.67.1)
+[17:21:17] [Craft Scheduler Thread - 13 - EcoSkills/WARN]: [EcoSkills] The newest version is 3.69.0
+[17:21:17] [Craft Scheduler Thread - 13 - EcoSkills/WARN]: [EcoSkills] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 21 - EcoArmor/WARN]: [EcoArmor] EcoArmor is out of date! (Version 8.78.0)
+[17:21:17] [Craft Scheduler Thread - 21 - EcoArmor/WARN]: [EcoArmor] The newest version is 8.80.0
+[17:21:17] [Craft Scheduler Thread - 21 - EcoArmor/WARN]: [EcoArmor] Download the new version!
+[17:21:17] [Craft Scheduler Thread - 4 - zAuctionHouseV3/INFO]: [zAuctionHouseV3 v3.2.4.0] New update available. Your version: 3.2.4.0, latest version: 4.0.0.7
+[17:21:17] [Craft Scheduler Thread - 4 - zAuctionHouseV3/INFO]: [zAuctionHouseV3 v3.2.4.0] Download plugin here: https://groupez.dev/resources/1
+[17:21:17] [Craft Scheduler Thread - 9 - zMenu/INFO]: [zMenu v1.1.0.7] New update available. Your version: 1.1.0.7, latest version: 1.1.1.4
+[17:21:17] [Craft Scheduler Thread - 9 - zMenu/INFO]: [zMenu v1.1.0.7] Download plugin here: https://groupez.dev/resources/253
+[17:21:18] [Server thread/ERROR]: [EcoSkills] 
+[17:21:18] [Server thread/ERROR]: [EcoSkills] Invalid configuration found at Skill enchanting xp-gain-methods:
+[17:21:18] [Server thread/ERROR]: [EcoSkills] (Cause) Argument 'trigger'
+[17:21:18] [Server thread/ERROR]: [EcoSkills] (Reason) Invalid trigger ID specified!
+[17:21:18] [Server thread/ERROR]: [EcoSkills] 
+[17:21:19] [Server thread/INFO]: [PlaceholderAPI] An update for PlaceholderAPI (v2.12.2) is available at:
+[17:21:19] [Server thread/INFO]: [PlaceholderAPI] https://www.spigotmc.org/resources/placeholderapi.6245/
+[17:21:19] [Server thread/INFO]: Done (135.417s)! For help, type "help"
+[17:21:19] [Craft Scheduler Thread - 9 - Skulls/INFO]: Skulls » Beginning initial download, it may take some time to insert all the skulls into the data file!
+[17:21:19] [Server thread/INFO]: [eco] Loaded eco
+[17:21:19] [Server thread/INFO]: [EcoItems] Loaded EcoItems
+[17:21:19] [Server thread/INFO]: [EcoMobs] Loaded EcoMobs
+[17:21:19] [Server thread/INFO]: [EcoJobs] Loaded EcoJobs
+[17:21:19] [Server thread/ERROR]: [EcoSkills] 
+[17:21:19] [Server thread/ERROR]: [EcoSkills] Invalid configuration found at Skill enchanting xp-gain-methods:
+[17:21:19] [Server thread/ERROR]: [EcoSkills] (Cause) Argument 'trigger'
+[17:21:19] [Server thread/ERROR]: [EcoSkills] (Reason) Invalid trigger ID specified!
+[17:21:19] [Server thread/ERROR]: [EcoSkills] 
+[17:21:19] [Server thread/INFO]: [EcoSkills] Loaded EcoSkills
+[17:21:19] [Server thread/INFO]: [EcoPets] Loaded EcoPets
+[17:21:20] [Server thread/INFO]: [Talismans] Loaded Talismans
+[17:21:20] [Server thread/INFO]: [EcoArmor] Loaded EcoArmor
+[17:21:21] [Server thread/INFO]: [libreforge] Loaded libreforge
+[17:21:21] [Craft Scheduler Thread - 9 - Skulls/INFO]: Skulls » Downloaded 102792 skulls in 2,299.389ms
+[17:21:21] [Server thread/INFO]: [AdvancedEnchantments] Successfully hooked into ProtocolLib, AdvancedEnchantments, WorldGuard, PlaceholderAPI, MythicMobs, ProtectionStones, Essentials, Vault, LuckPerms.
+[17:21:21] [Server thread/INFO]: [AdvancedEnchantments] Hooked into AdvancedEnchantments
+[17:21:21] [Server thread/INFO]: [ExcellentCrates] Hooked into ExcellentCrates
+[17:21:21] [Server thread/INFO]: [EconomyShopGUI] Hooked into EconomyShopGUI
+[17:21:21] [Server thread/INFO]: [MythicMobs] Using internal version as PluginVersion{major=5, minor=11, bugfix=0} for loading MythicMobs.
+[17:21:21] [Server thread/INFO]: [MythicMobs] Hooked into MythicMobs
+[17:21:21] [Server thread/INFO]: [Shopkeepers] Hooked into Shopkeepers
+[17:21:21] [Server thread/INFO]: [VotifierPlus] Hooked into VotifierPlus
+[17:21:22] [Craft Scheduler Thread - 4 - BattlePass/INFO]: [BattlePass] You're using an outdated version of BattlePass. A new version is available: 5.0.8
+[17:21:22] [Craft Scheduler Thread - 4 - BattlePass/INFO]: [BattlePass] Keep your Advanced plugins up to date automatically with MintServers Unlimited Hosting: https://mintservers.com/
+[17:21:22] [Craft Scheduler Thread - 12 - AdvancedEnchantments/INFO]: [AdvancedEnchantments] You're using an outdated version of AdvancedEnchantments. A new version is available: 9.23.0
+[17:21:22] [Craft Scheduler Thread - 12 - AdvancedEnchantments/INFO]: [AdvancedEnchantments] Keep your Advanced plugins up to date automatically with MintServers Unlimited Hosting: https://mintservers.com/
+[17:21:23] [pool-83-thread-1/INFO]: Skulls » Finished inserting all heads into the data file!
+[17:21:23] [Craft Scheduler Thread - 11 - SpawnerMeta/INFO]: [Spawner Meta v25.4] New version is available: v25.6! To download visit: https://www.spigotmc.org/resources/spawnermeta.74188/
+[17:21:23] [Craft Scheduler Thread - 4 - AxSellwands/INFO]: AxSellwands » There is a new version of AxSellwands available! (current: 1.12.0 | latest: 1.13.0)
+[17:21:26] [Craft Scheduler Thread - 16 - VotifierPlus/INFO]: [VotifierPlus] VotifierPlus is up to date! Version: 1.4.3
+[17:21:26] [Server thread/INFO]: [nLogin] 
+[17:21:26] [Server thread/INFO]: [nLogin]  Update your nLogin in the next maintenance window.
+[17:21:26] [Server thread/INFO]: [nLogin]  A vulnerability identified and already actively exploited could compromise your premium users.
+[17:21:26] [Server thread/INFO]: [nLogin]  A hotfix is already available as of version 2.0.12. A more elaborate fix will be released in the next few days.
+[17:21:26] [Server thread/INFO]: [nLogin] 
+[17:21:26] [Server thread/INFO]: [nLogin]  Sincerely, NickUC team
+[17:21:59] [User Authenticator #0/INFO]: UUID of player PanTajados is f7217084-9386-39a2-9126-eb6554396b3d
+[17:21:59] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [eco, LuckPerms, Skulls, DeluxeMenus, ProtocolLib, WorldGuard]
+[17:22:01] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.
+[17:22:02] [Server thread/INFO]: Welcome PanTajados for the first time! Enjoy your stay!
+[17:22:02] [Server thread/INFO]: PanTajados[/10.110.122.120:54520] logged in with entity id 1 at ([world]9.5, 70.0, -46.5)
+[17:22:02] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /give PanTajados bread 10
+[17:22:02] [Server thread/INFO]: Giving 10 of bread to PanTajados.
+[17:22:02] [Server thread/INFO]: PanTajados has made the advancement [Getting an Upgrade]
+[17:22:02] [Craft Scheduler Thread - 13 - RealScoreboard/INFO]: [RealScoreboard] Using 1.17+ ping method.
+[17:22:49] [User Authenticator #0/INFO]: UUID of player apolofs is 9e9c9df8-57aa-3ef3-8bb9-b85629a1c59c
+[17:23:01] [Server thread/WARN]: java.util.concurrent.CompletionException: java.lang.RuntimeException: Skin URL is null
+[17:23:01] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:332)
+[17:23:01] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.uniAcceptNow(CompletableFuture.java:747)
+[17:23:01] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.uniAcceptStage(CompletableFuture.java:735)
+[17:23:01] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.thenAccept(CompletableFuture.java:2214)
+[17:23:01] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.model.limb.UserLimbRegistry.generate(UserLimbRegistry.java:147)
+[17:23:01] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.core.listener.PlayerListener.onJoin(PlayerListener.java:22)
+[17:23:01] [Server thread/WARN]: 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80)
+[17:23:01] [Server thread/WARN]: 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71)
+[17:23:01] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54)
+[17:23:01] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131)
+[17:23:01] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:236)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.network.config.PrepareSpawnTask$Ready.spawn(PrepareSpawnTask.java:313)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.network.config.PrepareSpawnTask.spawnPlayer(PrepareSpawnTask.java:139)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:210)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1511)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1229)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1352)
+[17:23:01] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:384)
+[17:23:01] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:23:01] [Server thread/WARN]: Caused by: java.lang.RuntimeException: Skin URL is null
+[17:23:01] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.utils.MojangAPI.getRawSkinData(MojangAPI.java:47)
+[17:23:01] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.model.limb.UserLimbRegistry.generate(UserLimbRegistry.java:146)
+[17:23:01] [Server thread/WARN]: 	... 19 more
+[17:23:01] [Server thread/INFO]: Welcome apolofs to the server!
+[17:23:01] [Server thread/INFO]: apolofs[/10.110.122.149:65363] logged in with entity id 489 at ([world]-54.46786913965647, 65.0, 39.776336391433404)
+[17:23:01] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /give apolofs bread 10
+[17:23:01] [Server thread/INFO]: Giving 10 of bread to apolofs.
+[17:23:21] [luckperms-command-executor/INFO]: [LP] Command not recognised.
+[17:23:27] [luckperms-command-executor/INFO]: [LP] User Sub Commands: (/lp user <user> ...)
+[17:23:27] [luckperms-command-executor/INFO]: > info
+[17:23:27] [luckperms-command-executor/INFO]: > permission
+[17:23:27] [luckperms-command-executor/INFO]: > parent
+[17:23:27] [luckperms-command-executor/INFO]: > meta
+[17:23:27] [luckperms-command-executor/INFO]: > editor
+[17:23:27] [luckperms-command-executor/INFO]: > promote - [track] [context...] [--dont-add-to-first]
+[17:23:27] [luckperms-command-executor/INFO]: > demote - [track] [context...] [--dont-remove-from-first]
+[17:23:27] [luckperms-command-executor/INFO]: > showtracks
+[17:23:27] [luckperms-command-executor/INFO]: > clear - [context...]
+[17:23:27] [luckperms-command-executor/INFO]: > clone - <user>
+[17:23:31] [Server thread/INFO]: apolofs was kicked due to keepalive timeout!
+[17:23:31] [Server thread/INFO]: apolofs lost connection: Timed out
+[17:23:32] [Server thread/INFO]: apolofs has left the server!
+[17:23:33] [luckperms-command-executor/INFO]: [LP] User Sub Commands: (/lp user <user> ...)
+[17:23:33] [luckperms-command-executor/INFO]: > info
+[17:23:33] [luckperms-command-executor/INFO]: > permission
+[17:23:33] [luckperms-command-executor/INFO]: > parent
+[17:23:33] [luckperms-command-executor/INFO]: > meta
+[17:23:33] [luckperms-command-executor/INFO]: > editor
+[17:23:33] [luckperms-command-executor/INFO]: > promote - [track] [context...] [--dont-add-to-first]
+[17:23:33] [luckperms-command-executor/INFO]: > demote - [track] [context...] [--dont-remove-from-first]
+[17:23:33] [luckperms-command-executor/INFO]: > showtracks
+[17:23:33] [luckperms-command-executor/INFO]: > clear - [context...]
+[17:23:33] [luckperms-command-executor/INFO]: > clone - <user>
+[17:23:45] [Server thread/INFO]: Made PanTajados a server operator
+[17:24:28] [User Authenticator #1/INFO]: UUID of player apolofs is 9e9c9df8-57aa-3ef3-8bb9-b85629a1c59c
+[17:24:33] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:24:33] [Server thread/WARN]: java.util.concurrent.CompletionException: java.lang.RuntimeException: Skin URL is null
+[17:24:33] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:332)
+[17:24:33] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.uniAcceptNow(CompletableFuture.java:747)
+[17:24:33] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.uniAcceptStage(CompletableFuture.java:735)
+[17:24:33] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.thenAccept(CompletableFuture.java:2214)
+[17:24:33] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.model.limb.UserLimbRegistry.generate(UserLimbRegistry.java:147)
+[17:24:33] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.core.listener.PlayerListener.onJoin(PlayerListener.java:22)
+[17:24:33] [Server thread/WARN]: 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80)
+[17:24:33] [Server thread/WARN]: 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71)
+[17:24:33] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54)
+[17:24:33] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131)
+[17:24:33] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:236)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.network.config.PrepareSpawnTask$Ready.spawn(PrepareSpawnTask.java:313)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.network.config.PrepareSpawnTask.spawnPlayer(PrepareSpawnTask.java:139)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:210)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1511)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1229)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1352)
+[17:24:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:384)
+[17:24:33] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:24:33] [Server thread/WARN]: Caused by: java.lang.RuntimeException: Skin URL is null
+[17:24:33] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.utils.MojangAPI.getRawSkinData(MojangAPI.java:47)
+[17:24:33] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.model.limb.UserLimbRegistry.generate(UserLimbRegistry.java:146)
+[17:24:33] [Server thread/WARN]: 	... 19 more
+[17:24:33] [Server thread/INFO]: Welcome apolofs to the server!
+[17:24:33] [Server thread/INFO]: apolofs[/10.110.122.149:65401] logged in with entity id 773 at ([world]-54.46786913965647, 65.0, 39.776336391433404)
+[17:24:46] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:24:52] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:24:57] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:25:04] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:25:09] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:25:15] [Server thread/INFO]: apolofs issued server command: /nlogin
+[17:25:19] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:25:20] [Server thread/INFO]: apolofs issued server command: /nlogin
+[17:25:23] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:25:23] [Server thread/INFO]: apolofs issued server command: /nlogin
+[17:25:25] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:25:25] [Server thread/INFO]: PanTajados lost connection: El plugin se ha recargado con éxito.
+[17:25:25] [Server thread/INFO]: PanTajados has left the server!
+[17:25:25] [Server thread/INFO]: apolofs lost connection: El plugin se ha recargado con éxito.
+[17:25:25] [Server thread/INFO]: apolofs has left the server!
+[17:25:36] [User Authenticator #2/INFO]: UUID of player PanTajados is f7217084-9386-39a2-9126-eb6554396b3d
+[17:25:50] [Server thread/INFO]: Welcome PanTajados to the server!
+[17:25:50] [Server thread/INFO]: PanTajados[/10.110.122.120:54602] logged in with entity id 878 at ([world]16.5, 72.0, -47.5)
+[17:25:50] [Folia Async Scheduler Thread #7/INFO]: [nLogin] The user PanTajados has successfully registered.
+[17:26:11] [Server thread/INFO]: PanTajados issued server command: /nlogin
+[17:26:19] [Server thread/INFO]: PanTajados issued server command: /gamemode creative
+[17:26:51] [User Authenticator #3/INFO]: UUID of player apolofs is 9e9c9df8-57aa-3ef3-8bb9-b85629a1c59c
+[17:27:12] [Server thread/INFO]: PanTajados issued server command: /spawn
+[17:27:42] [Server thread/WARN]: java.util.concurrent.CompletionException: java.lang.RuntimeException: Skin URL is null
+[17:27:42] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:332)
+[17:27:42] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.uniAcceptNow(CompletableFuture.java:747)
+[17:27:42] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.uniAcceptStage(CompletableFuture.java:735)
+[17:27:42] [Server thread/WARN]: 	at java.base/java.util.concurrent.CompletableFuture.thenAccept(CompletableFuture.java:2214)
+[17:27:42] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.model.limb.UserLimbRegistry.generate(UserLimbRegistry.java:147)
+[17:27:42] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.core.listener.PlayerListener.onJoin(PlayerListener.java:22)
+[17:27:42] [Server thread/WARN]: 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80)
+[17:27:42] [Server thread/WARN]: 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71)
+[17:27:42] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54)
+[17:27:42] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131)
+[17:27:42] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:236)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.network.config.PrepareSpawnTask$Ready.spawn(PrepareSpawnTask.java:313)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.network.config.PrepareSpawnTask.spawnPlayer(PrepareSpawnTask.java:139)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:210)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1511)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1229)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1352)
+[17:27:42] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:384)
+[17:27:42] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:27:42] [Server thread/WARN]: Caused by: java.lang.RuntimeException: Skin URL is null
+[17:27:42] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.utils.MojangAPI.getRawSkinData(MojangAPI.java:47)
+[17:27:42] [Server thread/WARN]: 	at ModelEngine-R4.0.9-2210.jar//com.ticxo.modelengine.api.model.limb.UserLimbRegistry.generate(UserLimbRegistry.java:146)
+[17:27:42] [Server thread/WARN]: 	... 19 more
+[17:27:42] [Server thread/INFO]: Welcome apolofs to the server!
+[17:27:42] [Server thread/INFO]: apolofs[/10.110.122.149:65444] logged in with entity id 1242 at ([world]-54.46786913965647, 65.0, 39.776336391433404)
+[17:27:42] [Folia Async Scheduler Thread #8/INFO]: [nLogin] The user apolofs has successfully registered.
+[17:27:48] [Server thread/INFO]: apolofs issued server command: /nlogin
+[17:27:48] [Server thread/INFO]: apolofs issued server command: /nlogin
+[17:28:34] [Server thread/INFO]: apolofs issued server command: /spawn
+[17:29:37] [Server thread/INFO]: PanTajados has made the advancement [Monster Hunter]

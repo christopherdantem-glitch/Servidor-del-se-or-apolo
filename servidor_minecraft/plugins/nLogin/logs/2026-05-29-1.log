@@ -1,0 +1,30 @@
+[2026/05/29 17:20:29 INFO]:           __             _       
+[2026/05/29 17:20:29 INFO]:   _ __   / /  ___   __ _(_)_ __  
+[2026/05/29 17:20:29 INFO]:  | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/05/29 17:20:29 INFO]:  | | | / /__| (_) | (_| | | | | |
+[2026/05/29 17:20:29 INFO]:  |_| |_\____/\___/ \__, |_|_| |_|
+[2026/05/29 17:20:29 INFO]:                   |___/            
+[2026/05/29 17:20:29 INFO]:  By: www.nickuc.com - V 2.0.11
+[2026/05/29 17:20:29 INFO]:  
+[2026/05/29 17:20:29 DEBUG]: The config.yml file was created successfully.
+[2026/05/29 17:20:29 DEBUG]: Loading the messages_es.yml message file...
+[2026/05/29 17:20:29 DEBUG]: Messages were loaded in 80 ms (single file).
+[2026/05/29 17:20:29 DEBUG]: Settings were loaded in 181 ms.
+[2026/05/29 17:20:29 DEBUG]: Loading database...
+[2026/05/29 17:20:30 INFO]: Generating RSA keypair... (this may take a while)
+[2026/05/29 17:20:30 INFO]: The RSA key pair was successfully generated. Took 0.33s
+[2026/05/29 17:20:30 DEBUG]: Starting logger filter...
+[2026/05/29 17:21:26 INFO]: 
+[2026/05/29 17:21:26 INFO]:  Update your nLogin in the next maintenance window.
+[2026/05/29 17:21:26 INFO]:  A vulnerability identified and already actively exploited could compromise your premium users.
+[2026/05/29 17:21:26 INFO]:  A hotfix is already available as of version 2.0.12. A more elaborate fix will be released in the next few days.
+[2026/05/29 17:21:26 INFO]: 
+[2026/05/29 17:21:26 INFO]:  Sincerely, NickUC team
+[2026/05/29 17:22:03 DEBUG]: Loading the messages_es.yml message file...
+[2026/05/29 17:25:25 DEBUG]: Loading the messages_es.yml message file...
+[2026/05/29 17:25:25 DEBUG]: Messages were loaded in 24 ms (single file).
+[2026/05/29 17:25:25 DEBUG]: Settings were loaded in 33 ms.
+[2026/05/29 17:25:50 DEBUG]: [SQLite] [UPDATE]: "INSERT INTO `nlogin` (`last_name`, `unique_id`, `mojang_id`, `bedrock_id`, `password`, `last_ip`, `creation_date`, `last_seen`, `email`, `discord`, `settings`) VALUES ('PanTajados', f7217084938639a29126eb6554396b3d, null, null, '$argon2id$v=19$m=32768,t=5,p=1$2xckjFBaYxRkTASuR0N2lQ$Q/eeNEidD22xTmax/6lGoFm2EZ489hjJu394UPB7A7o', '10.110.122.120', '2026-05-29 17:25:50.492', '2026-05-29 17:25:50.492', null, null, '{"settings":[{"value":true,"key":"force-invalid-session"}],"version":0}')" (applied to all columns)
+[2026/05/29 17:25:50 INFO]: The user PanTajados has successfully registered.
+[2026/05/29 17:27:42 DEBUG]: [SQLite] [UPDATE]: "INSERT INTO `nlogin` (`last_name`, `unique_id`, `mojang_id`, `bedrock_id`, `password`, `last_ip`, `creation_date`, `last_seen`, `email`, `discord`, `settings`) VALUES ('apolofs', 9e9c9df857aa3ef38bb9b85629a1c59c, null, null, '$argon2id$v=19$m=32768,t=5,p=1$Pdhu77hi663qUU+V0351rg$cDGarcZx7biVW0GIItBgpJuToIjQZF54GoHJZvCuUDk', '10.110.122.149', '2026-05-29 17:27:42.084', '2026-05-29 17:27:42.084', null, null, '{"settings":[{"value":true,"key":"force-invalid-session"}],"version":0}')" (applied to all columns)
+[2026/05/29 17:27:42 INFO]: The user apolofs has successfully registered.

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 10.110.122.120
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780075632847
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780075525668
+  login: 1780075550472
+money: '0'
+last-account-name: PanTajados
+lastlocation:
+  world: 6f368042-df94-42c8-8122-32ecf6d1b027
+  world-name: world
+  x: 118.92988931585548
+  y: 87.98328515761246
+  z: -57.78111937585736
+  yaw: 4.492414951324463
+  pitch: 43.55115509033203
+logoutlocation:
+  world: 6f368042-df94-42c8-8122-32ecf6d1b027
+  world-name: world
+  x: 16.5
+  y: 72.0
+  z: -47.5
+  yaw: -1.747036099433899
+  pitch: -0.9359121918678284
